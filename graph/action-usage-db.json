@@ -816,7 +816,7 @@
             }
         ]
     },
-    "LastStartTimeName": "Tue, 19 Jun 2012 00:00:00 GMT",
+    "LastStartTimeName": "Sun, 09 Feb 2014 00:00:00 GMT",
     "stevenlovegrove": {
         "Pangolin": [
             {
@@ -2044,7 +2044,7 @@
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": false,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": false,
                     "has_pages": false,
                     "has_discussions": false,
@@ -2310,7 +2310,7 @@
                     "releases_url": "https://api.github.com/repos/falltergeist/falltergeist/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/falltergeist/falltergeist/deployments",
                     "created_at": "2012-11-24T10:08:12Z",
-                    "updated_at": "2026-05-22T13:47:18Z",
+                    "updated_at": "2026-12-16T17:39:17Z",
                     "pushed_at": "2023-01-05T21:09:54Z",
                     "git_url": "git://github.com/falltergeist/falltergeist.git",
                     "ssh_url": "git@github.com:falltergeist/falltergeist.git",
@@ -2318,12 +2318,12 @@
                     "svn_url": "https://github.com/falltergeist/falltergeist",
                     "homepage": "https://falltergeist.org",
                     "size": 8306,
-                    "stargazers_count": 888,
-                    "watchers_count": 888,
+                    "stargazers_count": 884,
+                    "watchers_count": 884,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": true,
@@ -2331,7 +2331,7 @@
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 116,
+                    "open_issues_count": 112,
                     "license": {
                         "key": "gpl-3.0",
                         "name": "GNU General Public License v3.0",
@@ -2353,8 +2353,8 @@
                     ],
                     "visibility": "public",
                     "forks": 91,
-                    "open_issues": 116,
-                    "watchers": 888,
+                    "open_issues": 112,
+                    "watchers": 884,
                     "default_branch": "develop",
                     "permissions": {
                         "admin": false,
@@ -2365,9 +2365,9 @@
                     },
                     "score": 1
                 },
-                "stars": 888,
+                "stars": 884,
                 "url": "https://api.github.com/repos/falltergeist/falltergeist",
-                "watchers": 888
+                "watchers": 884
             }
         ]
     },
@@ -2375,9 +2375,9 @@
         "python": [
             {
                 "actionName": "run-vcpkg",
-                "line": 20,
-                "url": "https://github.com/boostorg/python/blob/develop/.github/workflows/test-windows.yml#L20",
-                "version": "v6"
+                "line": 53,
+                "url": "https://github.com/boostorg/python/blob/develop/.github/workflows/test-windows.yml#L53",
+                "version": "b1a0dd252f06b9e25b3c022a9a03bd7a427fb6a2"
             },
             {
                 "name": "python",
@@ -2450,28 +2450,28 @@
                     "releases_url": "https://api.github.com/repos/boostorg/python/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/boostorg/python/deployments",
                     "created_at": "2013-01-13T15:59:06Z",
-                    "updated_at": "2026-05-20T06:38:16Z",
-                    "pushed_at": "2026-04-26T21:39:24Z",
+                    "updated_at": "2026-11-19T18:54:02Z",
+                    "pushed_at": "2026-12-11T17:24:44Z",
                     "git_url": "git://github.com/boostorg/python.git",
                     "ssh_url": "git@github.com:boostorg/python.git",
                     "clone_url": "https://github.com/boostorg/python.git",
                     "svn_url": "https://github.com/boostorg/python",
                     "homepage": "http://boostorg.github.io/python",
-                    "size": 21039,
-                    "stargazers_count": 529,
-                    "watchers_count": 529,
+                    "size": 21065,
+                    "stargazers_count": 539,
+                    "watchers_count": 539,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": true,
                     "has_discussions": false,
-                    "forks_count": 220,
+                    "forks_count": 224,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 210,
+                    "open_issues_count": 207,
                     "license": {
                         "key": "bsl-1.0",
                         "name": "Boost Software License 1.0",
@@ -2486,9 +2486,9 @@
                     "pull_request_creation_policy": "all",
                     "topics": [],
                     "visibility": "public",
-                    "forks": 220,
-                    "open_issues": 210,
-                    "watchers": 529,
+                    "forks": 224,
+                    "open_issues": 207,
+                    "watchers": 539,
                     "default_branch": "develop",
                     "permissions": {
                         "admin": false,
@@ -2499,9 +2499,9 @@
                     },
                     "score": 1
                 },
-                "stars": 529,
+                "stars": 539,
                 "url": "https://api.github.com/repos/boostorg/python",
-                "watchers": 529
+                "watchers": 539
             }
         ]
     },
@@ -2584,7 +2584,7 @@
                     "releases_url": "https://api.github.com/repos/BoomerangDecompiler/boomerang/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/BoomerangDecompiler/boomerang/deployments",
                     "created_at": "2013-01-25T12:26:59Z",
-                    "updated_at": "2026-04-10T11:07:07Z",
+                    "updated_at": "2026-11-20T17:01:24Z",
                     "pushed_at": "2020-12-28T17:39:19Z",
                     "git_url": "git://github.com/BoomerangDecompiler/boomerang.git",
                     "ssh_url": "git@github.com:BoomerangDecompiler/boomerang.git",
@@ -2592,16 +2592,16 @@
                     "svn_url": "https://github.com/BoomerangDecompiler/boomerang",
                     "homepage": "",
                     "size": 40153,
-                    "stargazers_count": 402,
-                    "watchers_count": 402,
+                    "stargazers_count": 407,
+                    "watchers_count": 407,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": false,
-                    "forks_count": 60,
+                    "forks_count": 62,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
@@ -2632,9 +2632,9 @@
                         "x86"
                     ],
                     "visibility": "public",
-                    "forks": 60,
+                    "forks": 62,
                     "open_issues": 38,
-                    "watchers": 402,
+                    "watchers": 407,
                     "default_branch": "develop",
                     "permissions": {
                         "admin": false,
@@ -2645,9 +2645,9 @@
                     },
                     "score": 1
                 },
-                "stars": 402,
+                "stars": 407,
                 "url": "https://api.github.com/repos/BoomerangDecompiler/boomerang",
-                "watchers": 402
+                "watchers": 407
             }
         ]
     },
@@ -2655,50 +2655,50 @@
         "zeal": [
             {
                 "actionName": "run-cmake",
-                "line": 60,
-                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/analyze-codeql.yaml#L60",
+                "line": 59,
+                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/analyze-codeql.yaml#L59",
                 "version": "v10"
             },
             {
                 "actionName": "run-cmake",
-                "line": 67,
-                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/build-check.yaml#L67",
-                "version": "v10"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 131,
-                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/build-check.yaml#L131",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-cmake",
-                "line": 144,
-                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/build-check.yaml#L144",
-                "version": "v10"
-            },
-            {
-                "actionName": "run-cmake",
-                "line": 218,
-                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/build-check.yaml#L218",
+                "line": 72,
+                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/build-check.yaml#L72",
                 "version": "v10"
             },
             {
                 "actionName": "run-vcpkg",
-                "line": 57,
-                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/release.yaml#L57",
+                "line": 134,
+                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/build-check.yaml#L134",
                 "version": "v11"
             },
             {
                 "actionName": "run-cmake",
-                "line": 70,
-                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/release.yaml#L70",
+                "line": 145,
+                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/build-check.yaml#L145",
                 "version": "v10"
             },
             {
                 "actionName": "run-cmake",
-                "line": 234,
-                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/release.yaml#L234",
+                "line": 215,
+                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/build-check.yaml#L215",
+                "version": "v10"
+            },
+            {
+                "actionName": "run-vcpkg",
+                "line": 64,
+                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/release.yaml#L64",
+                "version": "v11"
+            },
+            {
+                "actionName": "run-cmake",
+                "line": 75,
+                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/release.yaml#L75",
+                "version": "v10"
+            },
+            {
+                "actionName": "run-cmake",
+                "line": 274,
+                "url": "https://github.com/zealdocs/zeal/blob/main/.github/workflows/release.yaml#L274",
                 "version": "v10"
             },
             {
@@ -2732,7 +2732,7 @@
                         "site_admin": false
                     },
                     "html_url": "https://github.com/zealdocs/zeal",
-                    "description": "Offline documentation browser inspired by Dash",
+                    "description": "Offline documentation browser. Your personal reference library, searchable in an instant.",
                     "fork": false,
                     "url": "https://api.github.com/repos/zealdocs/zeal",
                     "forks_url": "https://api.github.com/repos/zealdocs/zeal/forks",
@@ -2772,28 +2772,28 @@
                     "releases_url": "https://api.github.com/repos/zealdocs/zeal/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/zealdocs/zeal/deployments",
                     "created_at": "2013-01-20T01:50:30Z",
-                    "updated_at": "2026-05-22T10:13:10Z",
-                    "pushed_at": "2026-05-17T14:48:04Z",
+                    "updated_at": "2026-12-19T02:17:07Z",
+                    "pushed_at": "2026-12-18T05:04:59Z",
                     "git_url": "git://github.com/zealdocs/zeal.git",
                     "ssh_url": "git@github.com:zealdocs/zeal.git",
                     "clone_url": "https://github.com/zealdocs/zeal.git",
                     "svn_url": "https://github.com/zealdocs/zeal",
                     "homepage": "https://zealdocs.org",
-                    "size": 6652,
-                    "stargazers_count": 12635,
-                    "watchers_count": 12635,
+                    "size": 8974,
+                    "stargazers_count": 12931,
+                    "watchers_count": 12931,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": false,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": true,
-                    "forks_count": 826,
+                    "forks_count": 855,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 128,
+                    "open_issues_count": 102,
                     "license": {
                         "key": "gpl-3.0",
                         "name": "GNU General Public License v3.0",
@@ -2816,14 +2816,17 @@
                         "docset",
                         "documentation",
                         "documentation-tool",
+                        "linux",
                         "offline",
                         "qt",
+                        "reference",
+                        "windows",
                         "zeal"
                     ],
                     "visibility": "public",
-                    "forks": 826,
-                    "open_issues": 128,
-                    "watchers": 12635,
+                    "forks": 855,
+                    "open_issues": 102,
+                    "watchers": 12931,
                     "default_branch": "main",
                     "permissions": {
                         "admin": false,
@@ -2834,152 +2837,13 @@
                     },
                     "score": 1
                 },
-                "stars": 12635,
+                "stars": 12931,
                 "url": "https://api.github.com/repos/zealdocs/zeal",
-                "watchers": 12635
+                "watchers": 12931
             }
         ]
     },
-    "hluk": {
-        "FakeVim": [
-            {
-                "actionName": "run-cmake",
-                "line": 59,
-                "url": "https://github.com/hluk/FakeVim/blob/master/.github/workflows/cmake.yml#L59",
-                "version": "v3"
-            },
-            {
-                "actionName": "run-cmake",
-                "line": 105,
-                "url": "https://github.com/hluk/FakeVim/blob/master/.github/workflows/cmake.yml#L105",
-                "version": "v3"
-            },
-            {
-                "name": "FakeVim",
-                "owner": "hluk",
-                "repo_orig": {
-                    "id": 8974696,
-                    "node_id": "MDEwOlJlcG9zaXRvcnk4OTc0Njk2",
-                    "name": "FakeVim",
-                    "full_name": "hluk/FakeVim",
-                    "private": false,
-                    "owner": {
-                        "login": "hluk",
-                        "id": 38054,
-                        "node_id": "MDQ6VXNlcjM4MDU0",
-                        "avatar_url": "https://avatars.githubusercontent.com/u/38054?v=4",
-                        "gravatar_id": "",
-                        "url": "https://api.github.com/users/hluk",
-                        "html_url": "https://github.com/hluk",
-                        "followers_url": "https://api.github.com/users/hluk/followers",
-                        "following_url": "https://api.github.com/users/hluk/following{/other_user}",
-                        "gists_url": "https://api.github.com/users/hluk/gists{/gist_id}",
-                        "starred_url": "https://api.github.com/users/hluk/starred{/owner}{/repo}",
-                        "subscriptions_url": "https://api.github.com/users/hluk/subscriptions",
-                        "organizations_url": "https://api.github.com/users/hluk/orgs",
-                        "repos_url": "https://api.github.com/users/hluk/repos",
-                        "events_url": "https://api.github.com/users/hluk/events{/privacy}",
-                        "received_events_url": "https://api.github.com/users/hluk/received_events",
-                        "type": "User",
-                        "user_view_type": "public",
-                        "site_admin": false
-                    },
-                    "html_url": "https://github.com/hluk/FakeVim",
-                    "description": "Vim emulation in QTextEdit, QPlainTextEdit and similar Qt widgets",
-                    "fork": false,
-                    "url": "https://api.github.com/repos/hluk/FakeVim",
-                    "forks_url": "https://api.github.com/repos/hluk/FakeVim/forks",
-                    "keys_url": "https://api.github.com/repos/hluk/FakeVim/keys{/key_id}",
-                    "collaborators_url": "https://api.github.com/repos/hluk/FakeVim/collaborators{/collaborator}",
-                    "teams_url": "https://api.github.com/repos/hluk/FakeVim/teams",
-                    "hooks_url": "https://api.github.com/repos/hluk/FakeVim/hooks",
-                    "issue_events_url": "https://api.github.com/repos/hluk/FakeVim/issues/events{/number}",
-                    "events_url": "https://api.github.com/repos/hluk/FakeVim/events",
-                    "assignees_url": "https://api.github.com/repos/hluk/FakeVim/assignees{/user}",
-                    "branches_url": "https://api.github.com/repos/hluk/FakeVim/branches{/branch}",
-                    "tags_url": "https://api.github.com/repos/hluk/FakeVim/tags",
-                    "blobs_url": "https://api.github.com/repos/hluk/FakeVim/git/blobs{/sha}",
-                    "git_tags_url": "https://api.github.com/repos/hluk/FakeVim/git/tags{/sha}",
-                    "git_refs_url": "https://api.github.com/repos/hluk/FakeVim/git/refs{/sha}",
-                    "trees_url": "https://api.github.com/repos/hluk/FakeVim/git/trees{/sha}",
-                    "statuses_url": "https://api.github.com/repos/hluk/FakeVim/statuses/{sha}",
-                    "languages_url": "https://api.github.com/repos/hluk/FakeVim/languages",
-                    "stargazers_url": "https://api.github.com/repos/hluk/FakeVim/stargazers",
-                    "contributors_url": "https://api.github.com/repos/hluk/FakeVim/contributors",
-                    "subscribers_url": "https://api.github.com/repos/hluk/FakeVim/subscribers",
-                    "subscription_url": "https://api.github.com/repos/hluk/FakeVim/subscription",
-                    "commits_url": "https://api.github.com/repos/hluk/FakeVim/commits{/sha}",
-                    "git_commits_url": "https://api.github.com/repos/hluk/FakeVim/git/commits{/sha}",
-                    "comments_url": "https://api.github.com/repos/hluk/FakeVim/comments{/number}",
-                    "issue_comment_url": "https://api.github.com/repos/hluk/FakeVim/issues/comments{/number}",
-                    "contents_url": "https://api.github.com/repos/hluk/FakeVim/contents/{+path}",
-                    "compare_url": "https://api.github.com/repos/hluk/FakeVim/compare/{base}...{head}",
-                    "merges_url": "https://api.github.com/repos/hluk/FakeVim/merges",
-                    "archive_url": "https://api.github.com/repos/hluk/FakeVim/{archive_format}{/ref}",
-                    "downloads_url": "https://api.github.com/repos/hluk/FakeVim/downloads",
-                    "issues_url": "https://api.github.com/repos/hluk/FakeVim/issues{/number}",
-                    "pulls_url": "https://api.github.com/repos/hluk/FakeVim/pulls{/number}",
-                    "milestones_url": "https://api.github.com/repos/hluk/FakeVim/milestones{/number}",
-                    "notifications_url": "https://api.github.com/repos/hluk/FakeVim/notifications{?since,all,participating}",
-                    "labels_url": "https://api.github.com/repos/hluk/FakeVim/labels{/name}",
-                    "releases_url": "https://api.github.com/repos/hluk/FakeVim/releases{/id}",
-                    "deployments_url": "https://api.github.com/repos/hluk/FakeVim/deployments",
-                    "created_at": "2013-03-23T18:09:53Z",
-                    "updated_at": "2026-04-25T19:10:11Z",
-                    "pushed_at": "2023-05-06T18:15:10Z",
-                    "git_url": "git://github.com/hluk/FakeVim.git",
-                    "ssh_url": "git@github.com:hluk/FakeVim.git",
-                    "clone_url": "https://github.com/hluk/FakeVim.git",
-                    "svn_url": "https://github.com/hluk/FakeVim",
-                    "homepage": null,
-                    "size": 469,
-                    "stargazers_count": 182,
-                    "watchers_count": 182,
-                    "language": "C++",
-                    "has_issues": true,
-                    "has_projects": true,
-                    "has_downloads": true,
-                    "has_wiki": true,
-                    "has_pages": false,
-                    "has_discussions": false,
-                    "forks_count": 31,
-                    "mirror_url": null,
-                    "archived": false,
-                    "disabled": false,
-                    "open_issues_count": 22,
-                    "license": {
-                        "key": "lgpl-2.1",
-                        "name": "GNU Lesser General Public License v2.1",
-                        "spdx_id": "LGPL-2.1",
-                        "url": "https://api.github.com/licenses/lgpl-2.1",
-                        "node_id": "MDc6TGljZW5zZTEx"
-                    },
-                    "allow_forking": true,
-                    "is_template": false,
-                    "web_commit_signoff_required": false,
-                    "has_pull_requests": true,
-                    "pull_request_creation_policy": "all",
-                    "topics": [],
-                    "visibility": "public",
-                    "forks": 31,
-                    "open_issues": 22,
-                    "watchers": 182,
-                    "default_branch": "master",
-                    "permissions": {
-                        "admin": false,
-                        "maintain": false,
-                        "push": false,
-                        "triage": false,
-                        "pull": true
-                    },
-                    "score": 1
-                },
-                "stars": 182,
-                "url": "https://api.github.com/repos/hluk/FakeVim",
-                "watchers": 182
-            }
-        ]
-    },
+    "hluk": {},
     "opencor": {
         "opencor": [
             {
@@ -3071,7 +2935,7 @@
                     "releases_url": "https://api.github.com/repos/opencor/opencor/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/opencor/opencor/deployments",
                     "created_at": "2013-05-09T11:07:58Z",
-                    "updated_at": "2026-03-11T06:03:01Z",
+                    "updated_at": "2026-12-04T18:58:56Z",
                     "pushed_at": "2025-07-29T03:51:35Z",
                     "git_url": "git://github.com/opencor/opencor.git",
                     "ssh_url": "git@github.com:opencor/opencor.git",
@@ -3079,18 +2943,18 @@
                     "svn_url": "https://github.com/opencor/opencor",
                     "homepage": "https://opencor.ws",
                     "size": 180599,
-                    "stargazers_count": 38,
-                    "watchers_count": 38,
+                    "stargazers_count": 43,
+                    "watchers_count": 43,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": false,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": false,
                     "has_pages": false,
                     "has_discussions": false,
-                    "forks_count": 27,
+                    "forks_count": 28,
                     "mirror_url": null,
-                    "archived": false,
+                    "archived": true,
                     "disabled": false,
                     "open_issues_count": 93,
                     "license": {
@@ -3107,9 +2971,9 @@
                     "pull_request_creation_policy": "all",
                     "topics": [],
                     "visibility": "public",
-                    "forks": 27,
+                    "forks": 28,
                     "open_issues": 93,
-                    "watchers": 38,
+                    "watchers": 43,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -3120,9 +2984,9 @@
                     },
                     "score": 1
                 },
-                "stars": 38,
+                "stars": 43,
                 "url": "https://api.github.com/repos/opencor/opencor",
-                "watchers": 38
+                "watchers": 43
             }
         ]
     },
@@ -3130,56 +2994,62 @@
         "forgottenserver": [
             {
                 "actionName": "get-cmake",
-                "line": 58,
-                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/build-vcpkg.yml#L58",
+                "line": 67,
+                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/build-vcpkg.yml#L67",
                 "version": "latest"
             },
             {
                 "actionName": "run-vcpkg",
-                "line": 61,
-                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/build-vcpkg.yml#L61",
+                "line": 72,
+                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/build-vcpkg.yml#L72",
                 "version": "v11"
             },
             {
                 "actionName": "run-cmake",
-                "line": 64,
-                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/build-vcpkg.yml#L64",
+                "line": 80,
+                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/build-vcpkg.yml#L80",
+                "version": "v10"
+            },
+            {
+                "actionName": "run-cmake",
+                "line": 94,
+                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/build-vcpkg.yml#L94",
                 "version": "v10"
             },
             {
                 "actionName": "get-cmake",
-                "line": 24,
-                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/release-vcpkg.yml#L24",
+                "line": 25,
+                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/release-vcpkg.yml#L25",
                 "version": "latest"
             },
             {
                 "actionName": "run-vcpkg",
-                "line": 27,
-                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/release-vcpkg.yml#L27",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-cmake",
                 "line": 30,
                 "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/release-vcpkg.yml#L30",
-                "version": "v10"
-            },
-            {
-                "actionName": "get-cmake",
-                "line": 33,
-                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/test.yml#L33",
-                "version": "latest"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 36,
-                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/test.yml#L36",
                 "version": "v11"
             },
             {
                 "actionName": "run-cmake",
+                "line": 33,
+                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/release-vcpkg.yml#L33",
+                "version": "v10"
+            },
+            {
+                "actionName": "get-cmake",
                 "line": 45,
                 "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/test.yml#L45",
+                "version": "latest"
+            },
+            {
+                "actionName": "run-vcpkg",
+                "line": 50,
+                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/test.yml#L50",
+                "version": "v11"
+            },
+            {
+                "actionName": "run-cmake",
+                "line": 59,
+                "url": "https://github.com/otland/forgottenserver/blob/master/.github/workflows/test.yml#L59",
                 "version": "v10"
             },
             {
@@ -3253,28 +3123,28 @@
                     "releases_url": "https://api.github.com/repos/otland/forgottenserver/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/otland/forgottenserver/deployments",
                     "created_at": "2013-07-01T01:57:06Z",
-                    "updated_at": "2026-05-21T02:40:31Z",
-                    "pushed_at": "2026-01-28T00:35:44Z",
+                    "updated_at": "2026-12-16T09:38:37Z",
+                    "pushed_at": "2026-12-14T13:24:36Z",
                     "git_url": "git://github.com/otland/forgottenserver.git",
                     "ssh_url": "git@github.com:otland/forgottenserver.git",
                     "clone_url": "https://github.com/otland/forgottenserver.git",
                     "svn_url": "https://github.com/otland/forgottenserver",
                     "homepage": "https://otland.net",
-                    "size": 34572,
-                    "stargazers_count": 1809,
-                    "watchers_count": 1809,
+                    "size": 36370,
+                    "stargazers_count": 1854,
+                    "watchers_count": 1854,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": false,
-                    "forks_count": 1144,
+                    "forks_count": 1140,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 224,
+                    "open_issues_count": 124,
                     "license": {
                         "key": "gpl-2.0",
                         "name": "GNU General Public License v2.0",
@@ -3294,9 +3164,9 @@
                         "server"
                     ],
                     "visibility": "public",
-                    "forks": 1144,
-                    "open_issues": 224,
-                    "watchers": 1809,
+                    "forks": 1140,
+                    "open_issues": 124,
+                    "watchers": 1854,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -3307,235 +3177,25 @@
                     },
                     "score": 1
                 },
-                "stars": 1809,
+                "stars": 1854,
                 "url": "https://api.github.com/repos/otland/forgottenserver",
-                "watchers": 1809
+                "watchers": 1854
             }
         ]
     },
-    "acgetchell": {
-        "CDT-plusplus": [
-            {
-                "actionName": "run-vcpkg",
-                "line": 40,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/asan.yml#L40",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 38,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/codecov-upload.yml#L38",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 40,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/cppcheck.yml#L40",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 40,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/linux-clang.yml#L40",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 40,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/linux-gcc.yml#L40",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 40,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/lsan.yml#L40",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 42,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/macos.yml#L42",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 40,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/msan.yml#L40",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 43,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/sonarcloud.yml#L43",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 40,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/tsan.yml#L40",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 40,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/valgrind.yml#L40",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 29,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/windows-msvc.yml#L29",
-                "version": "v11"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 29,
-                "url": "https://github.com/acgetchell/CDT-plusplus/blob/develop/.github/workflows/windows-pkgx.yml#L29",
-                "version": "v11"
-            },
-            {
-                "name": "CDT-plusplus",
-                "owner": "acgetchell",
-                "repo_orig": {
-                    "id": 11688464,
-                    "node_id": "MDEwOlJlcG9zaXRvcnkxMTY4ODQ2NA==",
-                    "name": "CDT-plusplus",
-                    "full_name": "acgetchell/CDT-plusplus",
-                    "private": false,
-                    "owner": {
-                        "login": "acgetchell",
-                        "id": 434849,
-                        "node_id": "MDQ6VXNlcjQzNDg0OQ==",
-                        "avatar_url": "https://avatars.githubusercontent.com/u/434849?v=4",
-                        "gravatar_id": "",
-                        "url": "https://api.github.com/users/acgetchell",
-                        "html_url": "https://github.com/acgetchell",
-                        "followers_url": "https://api.github.com/users/acgetchell/followers",
-                        "following_url": "https://api.github.com/users/acgetchell/following{/other_user}",
-                        "gists_url": "https://api.github.com/users/acgetchell/gists{/gist_id}",
-                        "starred_url": "https://api.github.com/users/acgetchell/starred{/owner}{/repo}",
-                        "subscriptions_url": "https://api.github.com/users/acgetchell/subscriptions",
-                        "organizations_url": "https://api.github.com/users/acgetchell/orgs",
-                        "repos_url": "https://api.github.com/users/acgetchell/repos",
-                        "events_url": "https://api.github.com/users/acgetchell/events{/privacy}",
-                        "received_events_url": "https://api.github.com/users/acgetchell/received_events",
-                        "type": "User",
-                        "user_view_type": "public",
-                        "site_admin": false
-                    },
-                    "html_url": "https://github.com/acgetchell/CDT-plusplus",
-                    "description": "Causal Dynamical Triangulations in C++ using CGAL",
-                    "fork": false,
-                    "url": "https://api.github.com/repos/acgetchell/CDT-plusplus",
-                    "forks_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/forks",
-                    "keys_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/keys{/key_id}",
-                    "collaborators_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/collaborators{/collaborator}",
-                    "teams_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/teams",
-                    "hooks_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/hooks",
-                    "issue_events_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/issues/events{/number}",
-                    "events_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/events",
-                    "assignees_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/assignees{/user}",
-                    "branches_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/branches{/branch}",
-                    "tags_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/tags",
-                    "blobs_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/git/blobs{/sha}",
-                    "git_tags_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/git/tags{/sha}",
-                    "git_refs_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/git/refs{/sha}",
-                    "trees_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/git/trees{/sha}",
-                    "statuses_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/statuses/{sha}",
-                    "languages_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/languages",
-                    "stargazers_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/stargazers",
-                    "contributors_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/contributors",
-                    "subscribers_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/subscribers",
-                    "subscription_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/subscription",
-                    "commits_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/commits{/sha}",
-                    "git_commits_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/git/commits{/sha}",
-                    "comments_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/comments{/number}",
-                    "issue_comment_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/issues/comments{/number}",
-                    "contents_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/contents/{+path}",
-                    "compare_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/compare/{base}...{head}",
-                    "merges_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/merges",
-                    "archive_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/{archive_format}{/ref}",
-                    "downloads_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/downloads",
-                    "issues_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/issues{/number}",
-                    "pulls_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/pulls{/number}",
-                    "milestones_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/milestones{/number}",
-                    "notifications_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/notifications{?since,all,participating}",
-                    "labels_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/labels{/name}",
-                    "releases_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/releases{/id}",
-                    "deployments_url": "https://api.github.com/repos/acgetchell/CDT-plusplus/deployments",
-                    "created_at": "2013-07-26T15:13:23Z",
-                    "updated_at": "2026-04-13T16:24:15Z",
-                    "pushed_at": "2026-01-05T14:17:49Z",
-                    "git_url": "git://github.com/acgetchell/CDT-plusplus.git",
-                    "ssh_url": "git@github.com:acgetchell/CDT-plusplus.git",
-                    "clone_url": "https://github.com/acgetchell/CDT-plusplus.git",
-                    "svn_url": "https://github.com/acgetchell/CDT-plusplus",
-                    "homepage": "https://www.adamgetchell.org/CDT-plusplus/index.html",
-                    "size": 134991,
-                    "stargazers_count": 70,
-                    "watchers_count": 70,
-                    "language": "C++",
-                    "has_issues": true,
-                    "has_projects": true,
-                    "has_downloads": true,
-                    "has_wiki": true,
-                    "has_pages": true,
-                    "has_discussions": true,
-                    "forks_count": 25,
-                    "mirror_url": null,
-                    "archived": false,
-                    "disabled": false,
-                    "open_issues_count": 9,
-                    "license": {
-                        "key": "bsd-3-clause",
-                        "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-                        "spdx_id": "BSD-3-Clause",
-                        "url": "https://api.github.com/licenses/bsd-3-clause",
-                        "node_id": "MDc6TGljZW5zZTU="
-                    },
-                    "allow_forking": true,
-                    "is_template": false,
-                    "web_commit_signoff_required": false,
-                    "has_pull_requests": true,
-                    "pull_request_creation_policy": "all",
-                    "topics": [
-                        "causal-dynamical-triangulations",
-                        "cgal-library",
-                        "cpp",
-                        "quantum-gravity"
-                    ],
-                    "visibility": "public",
-                    "forks": 25,
-                    "open_issues": 9,
-                    "watchers": 70,
-                    "default_branch": "develop",
-                    "permissions": {
-                        "admin": false,
-                        "maintain": false,
-                        "push": false,
-                        "triage": false,
-                        "pull": true
-                    },
-                    "score": 1
-                },
-                "stars": 70,
-                "url": "https://api.github.com/repos/acgetchell/CDT-plusplus",
-                "watchers": 70
-            }
-        ]
-    },
+    "acgetchell": {},
     "rathena": {
         "rathena": [
             {
                 "actionName": "get-cmake",
-                "line": 40,
-                "url": "https://github.com/rathena/rathena/blob/master/.github/workflows/build_servers_cmake.yml#L40",
+                "line": 41,
+                "url": "https://github.com/rathena/rathena/blob/master/.github/workflows/build_servers_cmake.yml#L41",
                 "version": "latest"
             },
             {
                 "actionName": "get-cmake",
-                "line": 50,
-                "url": "https://github.com/rathena/rathena/blob/master/.github/workflows/build_servers_cmake_osx.yml#L50",
+                "line": 48,
+                "url": "https://github.com/rathena/rathena/blob/master/.github/workflows/build_servers_cmake_osx.yml#L48",
                 "version": "latest"
             },
             {
@@ -3609,28 +3269,28 @@
                     "releases_url": "https://api.github.com/repos/rathena/rathena/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/rathena/rathena/deployments",
                     "created_at": "2013-07-17T22:19:43Z",
-                    "updated_at": "2026-05-22T03:43:47Z",
-                    "pushed_at": "2026-05-21T10:37:26Z",
+                    "updated_at": "2026-12-17T01:03:18Z",
+                    "pushed_at": "2026-12-04T00:29:30Z",
                     "git_url": "git://github.com/rathena/rathena.git",
                     "ssh_url": "git@github.com:rathena/rathena.git",
                     "clone_url": "https://github.com/rathena/rathena.git",
                     "svn_url": "https://github.com/rathena/rathena",
                     "homepage": "https://rathena.org/board/",
-                    "size": 373695,
-                    "stargazers_count": 3409,
-                    "watchers_count": 3409,
+                    "size": 412134,
+                    "stargazers_count": 3700,
+                    "watchers_count": 3700,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": false,
-                    "forks_count": 2673,
+                    "forks_count": 2839,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 603,
+                    "open_issues_count": 691,
                     "license": {
                         "key": "gpl-3.0",
                         "name": "GNU General Public License v3.0",
@@ -3658,9 +3318,9 @@
                         "yaml"
                     ],
                     "visibility": "public",
-                    "forks": 2673,
-                    "open_issues": 603,
-                    "watchers": 3409,
+                    "forks": 2839,
+                    "open_issues": 691,
+                    "watchers": 3700,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -3671,9 +3331,9 @@
                     },
                     "score": 1
                 },
-                "stars": 3409,
+                "stars": 3700,
                 "url": "https://api.github.com/repos/rathena/rathena",
-                "watchers": 3409
+                "watchers": 3700
             }
         ]
     },
@@ -3681,8 +3341,8 @@
         "quackle": [
             {
                 "actionName": "get-cmake",
-                "line": 92,
-                "url": "https://github.com/quackle/quackle/blob/master/.github/workflows/build.yml#L92",
+                "line": 79,
+                "url": "https://github.com/quackle/quackle/blob/master/.github/workflows/build.yml#L79",
                 "version": "latest"
             },
             {
@@ -3756,28 +3416,28 @@
                     "releases_url": "https://api.github.com/repos/quackle/quackle/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/quackle/quackle/deployments",
                     "created_at": "2013-08-25T08:06:22Z",
-                    "updated_at": "2026-05-16T12:41:47Z",
-                    "pushed_at": "2023-07-23T14:40:31Z",
+                    "updated_at": "2026-11-22T10:27:22Z",
+                    "pushed_at": "2026-12-19T00:08:00Z",
                     "git_url": "git://github.com/quackle/quackle.git",
                     "ssh_url": "git@github.com:quackle/quackle.git",
                     "clone_url": "https://github.com/quackle/quackle.git",
                     "svn_url": "https://github.com/quackle/quackle",
                     "homepage": null,
-                    "size": 62068,
-                    "stargazers_count": 197,
-                    "watchers_count": 197,
+                    "size": 64359,
+                    "stargazers_count": 211,
+                    "watchers_count": 211,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": false,
-                    "forks_count": 48,
+                    "forks_count": 52,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 75,
+                    "open_issues_count": 67,
                     "license": {
                         "key": "other",
                         "name": "Other",
@@ -3800,9 +3460,9 @@
                         "simulator"
                     ],
                     "visibility": "public",
-                    "forks": 48,
-                    "open_issues": 75,
-                    "watchers": 197,
+                    "forks": 52,
+                    "open_issues": 67,
+                    "watchers": 211,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -3813,9 +3473,9 @@
                     },
                     "score": 1
                 },
-                "stars": 197,
+                "stars": 211,
                 "url": "https://api.github.com/repos/quackle/quackle",
-                "watchers": 197
+                "watchers": 211
             }
         ]
     },
@@ -3825,6 +3485,12 @@
                 "actionName": "get-cmake",
                 "line": 63,
                 "url": "https://github.com/Sigil-Ebook/Sigil/blob/master/.github/workflows/build_appimage.yml#L63",
+                "version": "latest"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 115,
+                "url": "https://github.com/Sigil-Ebook/Sigil/blob/master/.github/workflows/build_prereleases.yml#L115",
                 "version": "latest"
             },
             {
@@ -3916,24 +3582,24 @@
                     "releases_url": "https://api.github.com/repos/Sigil-Ebook/Sigil/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/Sigil-Ebook/Sigil/deployments",
                     "created_at": "2013-09-15T15:41:20Z",
-                    "updated_at": "2026-05-22T18:30:38Z",
-                    "pushed_at": "2026-05-22T18:30:34Z",
+                    "updated_at": "2026-12-18T16:34:38Z",
+                    "pushed_at": "2026-12-18T22:03:09Z",
                     "git_url": "git://github.com/Sigil-Ebook/Sigil.git",
                     "ssh_url": "git@github.com:Sigil-Ebook/Sigil.git",
                     "clone_url": "https://github.com/Sigil-Ebook/Sigil.git",
                     "svn_url": "https://github.com/Sigil-Ebook/Sigil",
                     "homepage": "",
-                    "size": 238505,
-                    "stargazers_count": 6795,
-                    "watchers_count": 6795,
+                    "size": 245472,
+                    "stargazers_count": 7102,
+                    "watchers_count": 7102,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": false,
                     "has_pages": false,
                     "has_discussions": false,
-                    "forks_count": 616,
+                    "forks_count": 636,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
@@ -3952,9 +3618,9 @@
                     "pull_request_creation_policy": "all",
                     "topics": [],
                     "visibility": "public",
-                    "forks": 616,
+                    "forks": 636,
                     "open_issues": 3,
-                    "watchers": 6795,
+                    "watchers": 7102,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -3965,55 +3631,43 @@
                     },
                     "score": 1
                 },
-                "stars": 6795,
+                "stars": 7102,
                 "url": "https://api.github.com/repos/Sigil-Ebook/Sigil",
-                "watchers": 6795
+                "watchers": 7102
             }
         ]
     },
     "Mudlet": {
         "Mudlet": [
             {
-                "actionName": "get-cmake",
-                "line": 76,
-                "url": "https://github.com/Mudlet/Mudlet/blob/development/.github/workflows/build-mudlet-pr.yml#L76",
-                "version": "v4.3.2"
+                "actionName": "run-cmake",
+                "line": 387,
+                "url": "https://github.com/Mudlet/Mudlet/blob/development/.github/workflows/build-mudlet-pr.yml#L387",
+                "version": "v10.9"
             },
             {
                 "actionName": "run-cmake",
-                "line": 294,
-                "url": "https://github.com/Mudlet/Mudlet/blob/development/.github/workflows/build-mudlet-pr.yml#L294",
-                "version": "v3"
+                "line": 491,
+                "url": "https://github.com/Mudlet/Mudlet/blob/development/.github/workflows/build-mudlet.yml#L491",
+                "version": "v10.9"
             },
             {
                 "actionName": "get-cmake",
-                "line": 82,
-                "url": "https://github.com/Mudlet/Mudlet/blob/development/.github/workflows/build-mudlet.yml#L82",
-                "version": "v4.3.2"
+                "line": 77,
+                "url": "https://github.com/Mudlet/Mudlet/blob/development/.github/workflows/codeql-analysis.yml#L77",
+                "version": "v4.5.1"
             },
             {
                 "actionName": "run-cmake",
-                "line": 300,
-                "url": "https://github.com/Mudlet/Mudlet/blob/development/.github/workflows/build-mudlet.yml#L300",
-                "version": "v3"
+                "line": 125,
+                "url": "https://github.com/Mudlet/Mudlet/blob/development/.github/workflows/codeql-analysis.yml#L125",
+                "version": "v10.9"
             },
             {
                 "actionName": "get-cmake",
-                "line": 101,
-                "url": "https://github.com/Mudlet/Mudlet/blob/development/.github/workflows/codeql-analysis.yml#L101",
-                "version": "v4.3.2"
-            },
-            {
-                "actionName": "run-cmake",
-                "line": 147,
-                "url": "https://github.com/Mudlet/Mudlet/blob/development/.github/workflows/codeql-analysis.yml#L147",
-                "version": "v3"
-            },
-            {
-                "actionName": "get-cmake",
-                "line": 31,
-                "url": "https://github.com/Mudlet/Mudlet/blob/development/.github/workflows/performance-analysis.yml#L31",
-                "version": "v4.3.2"
+                "line": 30,
+                "url": "https://github.com/Mudlet/Mudlet/blob/development/.github/workflows/performance-analysis.yml#L30",
+                "version": "v4.5.1"
             },
             {
                 "name": "Mudlet",
@@ -4086,34 +3740,34 @@
                     "releases_url": "https://api.github.com/repos/Mudlet/Mudlet/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/Mudlet/Mudlet/deployments",
                     "created_at": "2013-12-11T14:04:21Z",
-                    "updated_at": "2026-05-27T15:00:38Z",
-                    "pushed_at": "2026-05-29T06:46:47Z",
+                    "updated_at": "2026-12-15T23:12:57Z",
+                    "pushed_at": "2026-12-18T21:29:27Z",
                     "git_url": "git://github.com/Mudlet/Mudlet.git",
                     "ssh_url": "git@github.com:Mudlet/Mudlet.git",
                     "clone_url": "https://github.com/Mudlet/Mudlet.git",
                     "svn_url": "https://github.com/Mudlet/Mudlet",
                     "homepage": "https://mudlet.org",
-                    "size": 207666,
-                    "stargazers_count": 882,
-                    "watchers_count": 882,
+                    "size": 428177,
+                    "stargazers_count": 931,
+                    "watchers_count": 931,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": false,
-                    "forks_count": 357,
+                    "forks_count": 399,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 564,
+                    "open_issues_count": 475,
                     "license": {
-                        "key": "gpl-2.0",
-                        "name": "GNU General Public License v2.0",
-                        "spdx_id": "GPL-2.0",
-                        "url": "https://api.github.com/licenses/gpl-2.0",
-                        "node_id": "MDc6TGljZW5zZTg="
+                        "key": "gpl-3.0",
+                        "name": "GNU General Public License v3.0",
+                        "spdx_id": "GPL-3.0",
+                        "url": "https://api.github.com/licenses/gpl-3.0",
+                        "node_id": "MDc6TGljZW5zZTk="
                     },
                     "allow_forking": true,
                     "is_template": false,
@@ -4143,9 +3797,9 @@
                         "windows"
                     ],
                     "visibility": "public",
-                    "forks": 357,
-                    "open_issues": 564,
-                    "watchers": 882,
+                    "forks": 399,
+                    "open_issues": 475,
+                    "watchers": 931,
                     "default_branch": "development",
                     "permissions": {
                         "admin": false,
@@ -4156,9 +3810,9 @@
                     },
                     "score": 1
                 },
-                "stars": 882,
+                "stars": 931,
                 "url": "https://api.github.com/repos/Mudlet/Mudlet",
-                "watchers": 882
+                "watchers": 931
             }
         ]
     },
@@ -25610,7 +25264,7 @@
                     "releases_url": "https://api.github.com/repos/MASD-Project/dogen/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/MASD-Project/dogen/deployments",
                     "created_at": "2012-09-25T11:15:20Z",
-                    "updated_at": "2026-03-20T18:27:33Z",
+                    "updated_at": "2026-11-03T09:53:22Z",
                     "pushed_at": "2025-11-26T17:45:57Z",
                     "git_url": "git://github.com/MASD-Project/dogen.git",
                     "ssh_url": "git@github.com:MASD-Project/dogen.git",
@@ -25618,12 +25272,12 @@
                     "svn_url": "https://github.com/MASD-Project/dogen",
                     "homepage": "",
                     "size": 113143,
-                    "stargazers_count": 48,
-                    "watchers_count": 48,
+                    "stargazers_count": 47,
+                    "watchers_count": 47,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": false,
@@ -25658,7 +25312,7 @@
                     "visibility": "public",
                     "forks": 20,
                     "open_issues": 0,
-                    "watchers": 48,
+                    "watchers": 47,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -25669,9 +25323,9 @@
                     },
                     "score": 1
                 },
-                "stars": 48,
+                "stars": 47,
                 "url": "https://api.github.com/repos/MASD-Project/dogen",
-                "watchers": 48
+                "watchers": 47
             }
         ]
     },
@@ -25691,14 +25345,8 @@
             },
             {
                 "actionName": "run-vcpkg",
-                "line": 317,
-                "url": "https://github.com/CleverRaven/Cataclysm-DDA/blob/master/.github/workflows/release.yml#L317",
-                "version": "b1a0dd252f06b9e25b3c022a9a03bd7a427fb6a2"
-            },
-            {
-                "actionName": "run-vcpkg",
-                "line": 245,
-                "url": "https://github.com/CleverRaven/Cataclysm-DDA/blob/master/.github/workflows/sdl3-matrix.yml#L245",
+                "line": 247,
+                "url": "https://github.com/CleverRaven/Cataclysm-DDA/blob/master/.github/workflows/release.yml#L247",
                 "version": "b1a0dd252f06b9e25b3c022a9a03bd7a427fb6a2"
             },
             {
@@ -25772,28 +25420,28 @@
                     "releases_url": "https://api.github.com/repos/CleverRaven/Cataclysm-DDA/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/CleverRaven/Cataclysm-DDA/deployments",
                     "created_at": "2012-09-26T22:57:43Z",
-                    "updated_at": "2026-05-23T02:50:57Z",
-                    "pushed_at": "2026-05-23T02:50:51Z",
+                    "updated_at": "2026-12-19T03:10:45Z",
+                    "pushed_at": "2026-12-19T01:33:46Z",
                     "git_url": "git://github.com/CleverRaven/Cataclysm-DDA.git",
                     "ssh_url": "git@github.com:CleverRaven/Cataclysm-DDA.git",
                     "clone_url": "https://github.com/CleverRaven/Cataclysm-DDA.git",
                     "svn_url": "https://github.com/CleverRaven/Cataclysm-DDA",
                     "homepage": "http://cataclysmdda.org",
-                    "size": 12538564,
-                    "stargazers_count": 12353,
-                    "watchers_count": 12353,
+                    "size": 12544478,
+                    "stargazers_count": 13671,
+                    "watchers_count": 13671,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": true,
                     "has_discussions": true,
-                    "forks_count": 4496,
+                    "forks_count": 4779,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 2900,
+                    "open_issues_count": 1861,
                     "license": {
                         "key": "other",
                         "name": "Other",
@@ -25810,13 +25458,12 @@
                         "c-plus-plus",
                         "cataclysm",
                         "game",
-                        "hacktoberfest",
                         "zombies"
                     ],
                     "visibility": "public",
-                    "forks": 4496,
-                    "open_issues": 2900,
-                    "watchers": 12353,
+                    "forks": 4779,
+                    "open_issues": 1861,
+                    "watchers": 13671,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -25827,9 +25474,9 @@
                     },
                     "score": 1
                 },
-                "stars": 12353,
+                "stars": 13671,
                 "url": "https://api.github.com/repos/CleverRaven/Cataclysm-DDA",
-                "watchers": 12353
+                "watchers": 13671
             }
         ]
     },
@@ -32002,63 +31649,129 @@
         "json": [
             {
                 "actionName": "get-cmake",
-                "line": 26,
-                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L26",
-                "version": "7bfc9baacbbdcb5e37957ad05c3546b3e222be3c"
+                "line": 38,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/big_endian.yml#L38",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
             },
             {
                 "actionName": "get-cmake",
-                "line": 57,
-                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L57",
-                "version": "7bfc9baacbbdcb5e37957ad05c3546b3e222be3c"
+                "line": 28,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L28",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
             },
             {
                 "actionName": "get-cmake",
-                "line": 74,
-                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L74",
-                "version": "7bfc9baacbbdcb5e37957ad05c3546b3e222be3c"
+                "line": 41,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L41",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
             },
             {
                 "actionName": "get-cmake",
-                "line": 91,
-                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L91",
-                "version": "7bfc9baacbbdcb5e37957ad05c3546b3e222be3c"
+                "line": 95,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L95",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
             },
             {
                 "actionName": "get-cmake",
-                "line": 152,
-                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L152",
-                "version": "7bfc9baacbbdcb5e37957ad05c3546b3e222be3c"
+                "line": 126,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L126",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
             },
             {
                 "actionName": "get-cmake",
-                "line": 167,
-                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L167",
-                "version": "7bfc9baacbbdcb5e37957ad05c3546b3e222be3c"
+                "line": 145,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L145",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
             },
             {
                 "actionName": "get-cmake",
-                "line": 185,
-                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L185",
-                "version": "7bfc9baacbbdcb5e37957ad05c3546b3e222be3c"
+                "line": 171,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L171",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
             },
             {
                 "actionName": "get-cmake",
-                "line": 203,
-                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L203",
-                "version": "7bfc9baacbbdcb5e37957ad05c3546b3e222be3c"
+                "line": 247,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L247",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
             },
             {
                 "actionName": "get-cmake",
-                "line": 232,
-                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L232",
-                "version": "7bfc9baacbbdcb5e37957ad05c3546b3e222be3c"
+                "line": 265,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L265",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
             },
             {
                 "actionName": "get-cmake",
-                "line": 262,
-                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L262",
-                "version": "7bfc9baacbbdcb5e37957ad05c3546b3e222be3c"
+                "line": 282,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L282",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 302,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L302",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 322,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L322",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 349,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L349",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 372,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L372",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 398,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L398",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 415,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L415",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 429,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L429",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 449,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L449",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 490,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/ubuntu.yml#L490",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 93,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/windows.yml#L93",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 217,
+                "url": "https://github.com/nlohmann/json/blob/develop/.github/workflows/windows.yml#L217",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
             },
             {
                 "name": "json",
@@ -32131,28 +31844,28 @@
                     "releases_url": "https://api.github.com/repos/nlohmann/json/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/nlohmann/json/deployments",
                     "created_at": "2013-07-04T08:47:49Z",
-                    "updated_at": "2026-05-22T22:22:11Z",
-                    "pushed_at": "2026-05-22T18:16:58Z",
+                    "updated_at": "2026-12-19T00:51:27Z",
+                    "pushed_at": "2026-12-19T00:17:31Z",
                     "git_url": "git://github.com/nlohmann/json.git",
                     "ssh_url": "git@github.com:nlohmann/json.git",
                     "clone_url": "https://github.com/nlohmann/json.git",
                     "svn_url": "https://github.com/nlohmann/json",
                     "homepage": "https://json.nlohmann.me",
-                    "size": 248902,
-                    "stargazers_count": 49756,
-                    "watchers_count": 49756,
+                    "size": 331874,
+                    "stargazers_count": 51138,
+                    "watchers_count": 51138,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": false,
                     "has_pages": true,
                     "has_discussions": true,
-                    "forks_count": 7401,
+                    "forks_count": 7630,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 68,
+                    "open_issues_count": 41,
                     "license": {
                         "key": "mit",
                         "name": "MIT License",
@@ -32187,9 +31900,9 @@
                         "ubjson"
                     ],
                     "visibility": "public",
-                    "forks": 7401,
-                    "open_issues": 68,
-                    "watchers": 49756,
+                    "forks": 7630,
+                    "open_issues": 41,
+                    "watchers": 51138,
                     "default_branch": "develop",
                     "permissions": {
                         "admin": false,
@@ -32200,9 +31913,9 @@
                     },
                     "score": 1
                 },
-                "stars": 49756,
+                "stars": 51138,
                 "url": "https://api.github.com/repos/nlohmann/json",
-                "watchers": 49756
+                "watchers": 51138
             }
         ]
     },
@@ -34233,9 +33946,21 @@
         "Halide": [
             {
                 "actionName": "get-cmake",
-                "line": 50,
-                "url": "https://github.com/halide/Halide/blob/main/.github/workflows/pip.yml#L50",
-                "version": "v4.3.2"
+                "line": 48,
+                "url": "https://github.com/halide/Halide/blob/main/.github/workflows/pip.yml#L48",
+                "version": "v4.5.1"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 146,
+                "url": "https://github.com/halide/Halide/blob/main/.github/workflows/pip.yml#L146",
+                "version": "v4.5.1"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 271,
+                "url": "https://github.com/halide/Halide/blob/main/.github/workflows/pip.yml#L271",
+                "version": "v4.5.1"
             },
             {
                 "name": "Halide",
@@ -34308,28 +34033,28 @@
                     "releases_url": "https://api.github.com/repos/halide/Halide/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/halide/Halide/deployments",
                     "created_at": "2012-07-31T04:05:25Z",
-                    "updated_at": "2026-05-22T17:22:06Z",
-                    "pushed_at": "2026-05-22T19:44:44Z",
+                    "updated_at": "2026-12-18T21:26:29Z",
+                    "pushed_at": "2026-12-19T03:11:35Z",
                     "git_url": "git://github.com/halide/Halide.git",
                     "ssh_url": "git@github.com:halide/Halide.git",
                     "clone_url": "https://github.com/halide/Halide.git",
                     "svn_url": "https://github.com/halide/Halide",
                     "homepage": "https://halide-lang.org",
-                    "size": 182006,
-                    "stargazers_count": 6537,
-                    "watchers_count": 6537,
+                    "size": 218677,
+                    "stargazers_count": 6661,
+                    "watchers_count": 6661,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": true,
-                    "forks_count": 1100,
+                    "forks_count": 1117,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 1126,
+                    "open_issues_count": 833,
                     "license": {
                         "key": "other",
                         "name": "Other",
@@ -34352,9 +34077,9 @@
                         "performance"
                     ],
                     "visibility": "public",
-                    "forks": 1100,
-                    "open_issues": 1126,
-                    "watchers": 6537,
+                    "forks": 1117,
+                    "open_issues": 833,
+                    "watchers": 6661,
                     "default_branch": "main",
                     "permissions": {
                         "admin": false,
@@ -34365,9 +34090,9 @@
                     },
                     "score": 1
                 },
-                "stars": 6537,
+                "stars": 6661,
                 "url": "https://api.github.com/repos/halide/Halide",
-                "watchers": 6537
+                "watchers": 6661
             }
         ]
     },
@@ -37093,8 +36818,8 @@
         "freeminer": [
             {
                 "actionName": "run-vcpkg",
-                "line": 104,
-                "url": "https://github.com/freeminer/freeminer/blob/master/.github/workflows/windows.yml#L104",
+                "line": 124,
+                "url": "https://github.com/freeminer/freeminer/blob/master/.github/workflows/windows.yml#L124",
                 "version": "v11"
             },
             {
@@ -37168,28 +36893,28 @@
                     "releases_url": "https://api.github.com/repos/freeminer/freeminer/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/freeminer/freeminer/deployments",
                     "created_at": "2013-11-26T22:06:31Z",
-                    "updated_at": "2025-11-12T02:41:49Z",
-                    "pushed_at": "2025-10-21T00:24:15Z",
+                    "updated_at": "2026-12-17T20:23:44Z",
+                    "pushed_at": "2026-12-14T16:40:39Z",
                     "git_url": "git://github.com/freeminer/freeminer.git",
                     "ssh_url": "git@github.com:freeminer/freeminer.git",
                     "clone_url": "https://github.com/freeminer/freeminer.git",
                     "svn_url": "https://github.com/freeminer/freeminer",
                     "homepage": "http://freeminer.org/",
-                    "size": 135991,
-                    "stargazers_count": 451,
-                    "watchers_count": 451,
+                    "size": 152861,
+                    "stargazers_count": 477,
+                    "watchers_count": 477,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": false,
                     "has_pages": false,
                     "has_discussions": false,
-                    "forks_count": 92,
+                    "forks_count": 93,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 66,
+                    "open_issues_count": 64,
                     "license": {
                         "key": "other",
                         "name": "Other",
@@ -37200,14 +36925,16 @@
                     "allow_forking": true,
                     "is_template": false,
                     "web_commit_signoff_required": false,
+                    "has_pull_requests": true,
+                    "pull_request_creation_policy": "all",
                     "topics": [
                         "game",
                         "minecraft"
                     ],
                     "visibility": "public",
-                    "forks": 92,
-                    "open_issues": 66,
-                    "watchers": 451,
+                    "forks": 93,
+                    "open_issues": 64,
+                    "watchers": 477,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -37218,9 +36945,9 @@
                     },
                     "score": 1
                 },
-                "stars": 451,
+                "stars": 477,
                 "url": "https://api.github.com/repos/freeminer/freeminer",
-                "watchers": 451
+                "watchers": 477
             }
         ]
     },
@@ -40354,7 +40081,7 @@
                     "releases_url": "https://api.github.com/repos/samp-incognito/samp-streamer-plugin/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/samp-incognito/samp-streamer-plugin/deployments",
                     "created_at": "2014-01-22T19:09:03Z",
-                    "updated_at": "2026-05-28T02:07:11Z",
+                    "updated_at": "2026-12-16T03:47:40Z",
                     "pushed_at": "2025-11-07T06:45:25Z",
                     "git_url": "git://github.com/samp-incognito/samp-streamer-plugin.git",
                     "ssh_url": "git@github.com:samp-incognito/samp-streamer-plugin.git",
@@ -40362,20 +40089,20 @@
                     "svn_url": "https://github.com/samp-incognito/samp-streamer-plugin",
                     "homepage": null,
                     "size": 8609,
-                    "stargazers_count": 249,
-                    "watchers_count": 249,
+                    "stargazers_count": 251,
+                    "watchers_count": 251,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": false,
-                    "forks_count": 109,
+                    "forks_count": 126,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 95,
+                    "open_issues_count": 96,
                     "license": {
                         "key": "apache-2.0",
                         "name": "Apache License 2.0",
@@ -40394,9 +40121,9 @@
                         "streamer"
                     ],
                     "visibility": "public",
-                    "forks": 109,
-                    "open_issues": 95,
-                    "watchers": 249,
+                    "forks": 126,
+                    "open_issues": 96,
+                    "watchers": 251,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -40407,9 +40134,9 @@
                     },
                     "score": 1
                 },
-                "stars": 249,
+                "stars": 251,
                 "url": "https://api.github.com/repos/samp-incognito/samp-streamer-plugin",
-                "watchers": 249
+                "watchers": 251
             }
         ]
     },
@@ -42465,15 +42192,15 @@
         "benchmark": [
             {
                 "actionName": "get-cmake",
-                "line": 24,
-                "url": "https://github.com/google/benchmark/blob/main/.github/workflows/build-and-test-min-cmake.yml#L24",
-                "version": "591817e96fcad43505fb4eae36172462abb3a42e"
+                "line": 29,
+                "url": "https://github.com/google/benchmark/blob/main/.github/workflows/build-and-test-min-cmake.yml#L29",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
             },
             {
                 "actionName": "get-cmake",
-                "line": 82,
-                "url": "https://github.com/google/benchmark/blob/main/.github/workflows/build-and-test.yml#L82",
-                "version": "591817e96fcad43505fb4eae36172462abb3a42e"
+                "line": 100,
+                "url": "https://github.com/google/benchmark/blob/main/.github/workflows/build-and-test.yml#L100",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
             },
             {
                 "name": "benchmark",
@@ -42546,28 +42273,28 @@
                     "releases_url": "https://api.github.com/repos/google/benchmark/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/google/benchmark/deployments",
                     "created_at": "2013-12-12T00:10:48Z",
-                    "updated_at": "2026-05-29T06:44:05Z",
-                    "pushed_at": "2026-05-27T17:37:18Z",
+                    "updated_at": "2026-12-18T18:22:20Z",
+                    "pushed_at": "2026-12-14T20:03:59Z",
                     "git_url": "git://github.com/google/benchmark.git",
                     "ssh_url": "git@github.com:google/benchmark.git",
                     "clone_url": "https://github.com/google/benchmark.git",
                     "svn_url": "https://github.com/google/benchmark",
                     "homepage": "",
-                    "size": 3453,
-                    "stargazers_count": 10209,
-                    "watchers_count": 10209,
+                    "size": 3798,
+                    "stargazers_count": 10579,
+                    "watchers_count": 10579,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": false,
                     "has_pages": true,
                     "has_discussions": false,
-                    "forks_count": 1773,
+                    "forks_count": 1849,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 180,
+                    "open_issues_count": 166,
                     "license": {
                         "key": "apache-2.0",
                         "name": "Apache License 2.0",
@@ -42584,9 +42311,9 @@
                         "benchmark"
                     ],
                     "visibility": "public",
-                    "forks": 1773,
-                    "open_issues": 180,
-                    "watchers": 10209,
+                    "forks": 1849,
+                    "open_issues": 166,
+                    "watchers": 10579,
                     "default_branch": "main",
                     "permissions": {
                         "admin": false,
@@ -42597,9 +42324,9 @@
                     },
                     "score": 1
                 },
-                "stars": 10209,
+                "stars": 10579,
                 "url": "https://api.github.com/repos/google/benchmark",
-                "watchers": 10209
+                "watchers": 10579
             }
         ],
         "minja": [
@@ -55720,24 +55447,24 @@
                     "releases_url": "https://api.github.com/repos/debrouxl/tilibs/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/debrouxl/tilibs/deployments",
                     "created_at": "2013-04-06T19:42:16Z",
-                    "updated_at": "2026-02-26T22:35:26Z",
-                    "pushed_at": "2026-02-24T23:27:15Z",
+                    "updated_at": "2026-12-11T16:54:35Z",
+                    "pushed_at": "2026-09-27T20:31:47Z",
                     "git_url": "git://github.com/debrouxl/tilibs.git",
                     "ssh_url": "git@github.com:debrouxl/tilibs.git",
                     "clone_url": "https://github.com/debrouxl/tilibs.git",
                     "svn_url": "https://github.com/debrouxl/tilibs",
                     "homepage": "http://lpg.ticalc.org/prj_tilp",
-                    "size": 11969,
-                    "stargazers_count": 83,
-                    "watchers_count": 83,
+                    "size": 12100,
+                    "stargazers_count": 93,
+                    "watchers_count": 93,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": true,
-                    "forks_count": 28,
+                    "forks_count": 33,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
@@ -55750,9 +55477,9 @@
                     "pull_request_creation_policy": "all",
                     "topics": [],
                     "visibility": "public",
-                    "forks": 28,
+                    "forks": 33,
                     "open_issues": 35,
-                    "watchers": 83,
+                    "watchers": 93,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -55763,9 +55490,9 @@
                     },
                     "score": 1
                 },
-                "stars": 83,
+                "stars": 93,
                 "url": "https://api.github.com/repos/debrouxl/tilibs",
-                "watchers": 83
+                "watchers": 93
             }
         ]
     },
@@ -64248,26 +63975,38 @@
         "jsoncons": [
             {
                 "actionName": "get-cmake",
-                "line": 197,
-                "url": "https://github.com/danielaparker/jsoncons/blob/master/.github/workflows/ubuntu.yml#L197",
+                "line": 161,
+                "url": "https://github.com/danielaparker/jsoncons/blob/master/.github/workflows/ubuntu.yml#L161",
                 "version": "latest"
             },
             {
                 "actionName": "get-cmake",
-                "line": 216,
-                "url": "https://github.com/danielaparker/jsoncons/blob/master/.github/workflows/ubuntu.yml#L216",
+                "line": 182,
+                "url": "https://github.com/danielaparker/jsoncons/blob/master/.github/workflows/ubuntu.yml#L182",
                 "version": "latest"
             },
             {
                 "actionName": "get-cmake",
-                "line": 237,
-                "url": "https://github.com/danielaparker/jsoncons/blob/master/.github/workflows/ubuntu.yml#L237",
+                "line": 201,
+                "url": "https://github.com/danielaparker/jsoncons/blob/master/.github/workflows/ubuntu.yml#L201",
                 "version": "latest"
             },
             {
                 "actionName": "get-cmake",
-                "line": 258,
-                "url": "https://github.com/danielaparker/jsoncons/blob/master/.github/workflows/ubuntu.yml#L258",
+                "line": 223,
+                "url": "https://github.com/danielaparker/jsoncons/blob/master/.github/workflows/ubuntu.yml#L223",
+                "version": "latest"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 244,
+                "url": "https://github.com/danielaparker/jsoncons/blob/master/.github/workflows/ubuntu.yml#L244",
+                "version": "latest"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 265,
+                "url": "https://github.com/danielaparker/jsoncons/blob/master/.github/workflows/ubuntu.yml#L265",
                 "version": "latest"
             },
             {
@@ -64341,28 +64080,28 @@
                     "releases_url": "https://api.github.com/repos/danielaparker/jsoncons/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/danielaparker/jsoncons/deployments",
                     "created_at": "2013-05-08T23:48:08Z",
-                    "updated_at": "2026-05-22T10:10:07Z",
-                    "pushed_at": "2026-05-21T19:32:09Z",
+                    "updated_at": "2026-12-15T19:51:20Z",
+                    "pushed_at": "2026-12-19T02:49:44Z",
                     "git_url": "git://github.com/danielaparker/jsoncons.git",
                     "ssh_url": "git@github.com:danielaparker/jsoncons.git",
                     "clone_url": "https://github.com/danielaparker/jsoncons.git",
                     "svn_url": "https://github.com/danielaparker/jsoncons",
                     "homepage": "https://danielaparker.github.io/jsoncons",
-                    "size": 54727,
-                    "stargazers_count": 842,
-                    "watchers_count": 842,
+                    "size": 56718,
+                    "stargazers_count": 867,
+                    "watchers_count": 867,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": false,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": false,
                     "has_pages": true,
                     "has_discussions": true,
-                    "forks_count": 202,
+                    "forks_count": 221,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 16,
+                    "open_issues_count": 25,
                     "license": {
                         "key": "other",
                         "name": "Other",
@@ -64398,9 +64137,9 @@
                         "ubjson"
                     ],
                     "visibility": "public",
-                    "forks": 202,
-                    "open_issues": 16,
-                    "watchers": 842,
+                    "forks": 221,
+                    "open_issues": 25,
+                    "watchers": 867,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -64411,9 +64150,9 @@
                     },
                     "score": 1
                 },
-                "stars": 842,
+                "stars": 867,
                 "url": "https://api.github.com/repos/danielaparker/jsoncons",
-                "watchers": 842
+                "watchers": 867
             }
         ]
     },
@@ -78710,14 +78449,14 @@
         "sonic-pi": [
             {
                 "actionName": "get-cmake",
-                "line": 104,
-                "url": "https://github.com/sonic-pi-net/sonic-pi/blob/dev/.github/workflows/build.yml#L104",
+                "line": 92,
+                "url": "https://github.com/sonic-pi-net/sonic-pi/blob/dev/.github/workflows/build.yml#L92",
                 "version": "v4.0.2"
             },
             {
                 "actionName": "get-cmake",
-                "line": 447,
-                "url": "https://github.com/sonic-pi-net/sonic-pi/blob/dev/.github/workflows/build.yml#L447",
+                "line": 428,
+                "url": "https://github.com/sonic-pi-net/sonic-pi/blob/dev/.github/workflows/build.yml#L428",
                 "version": "v4.0.2"
             },
             {
@@ -78791,28 +78530,28 @@
                     "releases_url": "https://api.github.com/repos/sonic-pi-net/sonic-pi/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/sonic-pi-net/sonic-pi/deployments",
                     "created_at": "2013-04-29T11:17:54Z",
-                    "updated_at": "2026-05-22T14:40:39Z",
-                    "pushed_at": "2026-05-14T10:10:09Z",
+                    "updated_at": "2026-12-18T23:00:58Z",
+                    "pushed_at": "2026-12-18T22:27:13Z",
                     "git_url": "git://github.com/sonic-pi-net/sonic-pi.git",
                     "ssh_url": "git@github.com:sonic-pi-net/sonic-pi.git",
                     "clone_url": "https://github.com/sonic-pi-net/sonic-pi.git",
                     "svn_url": "https://github.com/sonic-pi-net/sonic-pi",
                     "homepage": "https://sonic-pi.net",
-                    "size": 411771,
-                    "stargazers_count": 11823,
-                    "watchers_count": 11823,
+                    "size": 479814,
+                    "stargazers_count": 12349,
+                    "watchers_count": 12349,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": true,
-                    "forks_count": 979,
+                    "forks_count": 1012,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 330,
+                    "open_issues_count": 48,
                     "license": {
                         "key": "other",
                         "name": "Other",
@@ -78834,13 +78573,14 @@
                         "livecoding",
                         "music",
                         "schools",
+                        "sonic-pi",
                         "synthesis",
                         "synthesizer"
                     ],
                     "visibility": "public",
-                    "forks": 979,
-                    "open_issues": 330,
-                    "watchers": 11823,
+                    "forks": 1012,
+                    "open_issues": 48,
+                    "watchers": 12349,
                     "default_branch": "dev",
                     "permissions": {
                         "admin": false,
@@ -78851,9 +78591,9 @@
                     },
                     "score": 1
                 },
-                "stars": 11823,
+                "stars": 12349,
                 "url": "https://api.github.com/repos/sonic-pi-net/sonic-pi",
-                "watchers": 11823
+                "watchers": 12349
             }
         ]
     },
@@ -78936,28 +78676,28 @@
                     "releases_url": "https://api.github.com/repos/protobuf-c/protobuf-c/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/protobuf-c/protobuf-c/deployments",
                     "created_at": "2013-11-16T02:33:30Z",
-                    "updated_at": "2025-11-26T19:26:08Z",
-                    "pushed_at": "2025-04-07T01:18:13Z",
+                    "updated_at": "2026-12-15T20:28:31Z",
+                    "pushed_at": "2026-12-19T01:12:51Z",
                     "git_url": "git://github.com/protobuf-c/protobuf-c.git",
                     "ssh_url": "git@github.com:protobuf-c/protobuf-c.git",
                     "clone_url": "https://github.com/protobuf-c/protobuf-c.git",
                     "svn_url": "https://github.com/protobuf-c/protobuf-c",
                     "homepage": "",
-                    "size": 1541,
-                    "stargazers_count": 2908,
-                    "watchers_count": 2908,
+                    "size": 2256,
+                    "stargazers_count": 3012,
+                    "watchers_count": 3012,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": true,
                     "has_discussions": true,
-                    "forks_count": 747,
+                    "forks_count": 774,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 31,
+                    "open_issues_count": 56,
                     "license": {
                         "key": "other",
                         "name": "Other",
@@ -78968,11 +78708,13 @@
                     "allow_forking": true,
                     "is_template": false,
                     "web_commit_signoff_required": false,
+                    "has_pull_requests": true,
+                    "pull_request_creation_policy": "all",
                     "topics": [],
                     "visibility": "public",
-                    "forks": 747,
-                    "open_issues": 31,
-                    "watchers": 2908,
+                    "forks": 774,
+                    "open_issues": 56,
+                    "watchers": 3012,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -78983,9 +78725,9 @@
                     },
                     "score": 1
                 },
-                "stars": 2908,
+                "stars": 3012,
                 "url": "https://api.github.com/repos/protobuf-c/protobuf-c",
-                "watchers": 2908
+                "watchers": 3012
             }
         ]
     },
@@ -85570,8 +85312,8 @@
         "screencloud": [
             {
                 "actionName": "get-cmake",
-                "line": 58,
-                "url": "https://github.com/olav-st/screencloud/blob/master/.github/workflows/build.yaml#L58",
+                "line": 67,
+                "url": "https://github.com/olav-st/screencloud/blob/master/.github/workflows/build.yaml#L67",
                 "version": "latest"
             },
             {
@@ -85645,28 +85387,28 @@
                     "releases_url": "https://api.github.com/repos/olav-st/screencloud/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/olav-st/screencloud/deployments",
                     "created_at": "2013-06-22T21:21:00Z",
-                    "updated_at": "2026-05-16T16:08:13Z",
-                    "pushed_at": "2026-05-22T21:37:36Z",
+                    "updated_at": "2026-11-05T22:08:44Z",
+                    "pushed_at": "2026-05-31T19:10:25Z",
                     "git_url": "git://github.com/olav-st/screencloud.git",
                     "ssh_url": "git@github.com:olav-st/screencloud.git",
                     "clone_url": "https://github.com/olav-st/screencloud.git",
                     "svn_url": "https://github.com/olav-st/screencloud",
                     "homepage": "http://screencloud.net",
-                    "size": 3887,
-                    "stargazers_count": 651,
-                    "watchers_count": 651,
+                    "size": 3942,
+                    "stargazers_count": 646,
+                    "watchers_count": 646,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": true,
                     "has_discussions": true,
-                    "forks_count": 111,
+                    "forks_count": 112,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 2,
+                    "open_issues_count": 1,
                     "license": {
                         "key": "gpl-2.0",
                         "name": "GNU General Public License v2.0",
@@ -85684,14 +85426,14 @@
                         "cmake",
                         "cross-platform",
                         "qt",
-                        "qt5",
+                        "qt6",
                         "screencloud",
                         "screenshot"
                     ],
                     "visibility": "public",
-                    "forks": 111,
-                    "open_issues": 2,
-                    "watchers": 651,
+                    "forks": 112,
+                    "open_issues": 1,
+                    "watchers": 646,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -85702,9 +85444,9 @@
                     },
                     "score": 1
                 },
-                "stars": 651,
+                "stars": 646,
                 "url": "https://api.github.com/repos/olav-st/screencloud",
-                "watchers": 651
+                "watchers": 646
             }
         ]
     },
@@ -85817,28 +85559,28 @@
                     "releases_url": "https://api.github.com/repos/srcML/srcML/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/srcML/srcML/deployments",
                     "created_at": "2013-09-04T18:58:12Z",
-                    "updated_at": "2026-05-01T23:33:30Z",
-                    "pushed_at": "2026-05-20T19:36:54Z",
+                    "updated_at": "2026-11-11T21:22:39Z",
+                    "pushed_at": "2026-12-18T20:41:01Z",
                     "git_url": "git://github.com/srcML/srcML.git",
                     "ssh_url": "git@github.com:srcML/srcML.git",
                     "clone_url": "https://github.com/srcML/srcML.git",
                     "svn_url": "https://github.com/srcML/srcML",
                     "homepage": "srcml.org",
-                    "size": 36505,
-                    "stargazers_count": 154,
-                    "watchers_count": 154,
+                    "size": 39894,
+                    "stargazers_count": 163,
+                    "watchers_count": 163,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": false,
-                    "forks_count": 40,
+                    "forks_count": 41,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 296,
+                    "open_issues_count": 520,
                     "license": {
                         "key": "gpl-3.0",
                         "name": "GNU General Public License v3.0",
@@ -85853,9 +85595,9 @@
                     "pull_request_creation_policy": "all",
                     "topics": [],
                     "visibility": "public",
-                    "forks": 40,
-                    "open_issues": 296,
-                    "watchers": 154,
+                    "forks": 41,
+                    "open_issues": 520,
+                    "watchers": 163,
                     "default_branch": "develop",
                     "permissions": {
                         "admin": false,
@@ -85866,9 +85608,9 @@
                     },
                     "score": 1
                 },
-                "stars": 154,
+                "stars": 163,
                 "url": "https://api.github.com/repos/srcML/srcML",
-                "watchers": 154
+                "watchers": 163
             }
         ]
     },
@@ -95868,8 +95610,20 @@
         "fifengine": [
             {
                 "actionName": "get-cmake",
-                "line": 99,
-                "url": "https://github.com/fifengine/fifengine/blob/main/.github/workflows/build-on-linux.yml#L99",
+                "line": 117,
+                "url": "https://github.com/fifengine/fifengine/blob/main/.github/workflows/build-on-linux.yml#L117",
+                "version": "latest"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 361,
+                "url": "https://github.com/fifengine/fifengine/blob/main/.github/workflows/build-wheels.yml#L361",
+                "version": "latest"
+            },
+            {
+                "actionName": "get-cmake",
+                "line": 80,
+                "url": "https://github.com/fifengine/fifengine/blob/main/.github/workflows/memory-management.yml#L80",
                 "version": "latest"
             },
             {
@@ -95943,28 +95697,28 @@
                     "releases_url": "https://api.github.com/repos/fifengine/fifengine/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/fifengine/fifengine/deployments",
                     "created_at": "2013-03-13T16:19:16Z",
-                    "updated_at": "2026-05-19T20:16:45Z",
-                    "pushed_at": "2026-05-19T20:16:33Z",
+                    "updated_at": "2026-11-12T14:17:56Z",
+                    "pushed_at": "2026-12-16T22:07:27Z",
                     "git_url": "git://github.com/fifengine/fifengine.git",
                     "ssh_url": "git@github.com:fifengine/fifengine.git",
                     "clone_url": "https://github.com/fifengine/fifengine.git",
                     "svn_url": "https://github.com/fifengine/fifengine",
                     "homepage": "http://www.fifengine.net",
-                    "size": 134066,
-                    "stargazers_count": 575,
-                    "watchers_count": 575,
+                    "size": 135720,
+                    "stargazers_count": 578,
+                    "watchers_count": 578,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": true,
                     "has_discussions": true,
-                    "forks_count": 77,
+                    "forks_count": 80,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 24,
+                    "open_issues_count": 12,
                     "license": {
                         "key": "lgpl-2.1",
                         "name": "GNU Lesser General Public License v2.1",
@@ -95979,9 +95733,9 @@
                     "pull_request_creation_policy": "all",
                     "topics": [],
                     "visibility": "public",
-                    "forks": 77,
-                    "open_issues": 24,
-                    "watchers": 575,
+                    "forks": 80,
+                    "open_issues": 12,
+                    "watchers": 578,
                     "default_branch": "main",
                     "permissions": {
                         "admin": false,
@@ -95992,9 +95746,9 @@
                     },
                     "score": 1
                 },
-                "stars": 575,
+                "stars": 578,
                 "url": "https://api.github.com/repos/fifengine/fifengine",
-                "watchers": 575
+                "watchers": 578
             }
         ]
     },
@@ -96247,8 +96001,8 @@
                     "releases_url": "https://api.github.com/repos/ecell/ecell4_base/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/ecell/ecell4_base/deployments",
                     "created_at": "2012-10-23T07:15:46Z",
-                    "updated_at": "2026-04-02T12:50:03Z",
-                    "pushed_at": "2026-04-02T12:49:54Z",
+                    "updated_at": "2026-12-16T03:12:49Z",
+                    "pushed_at": "2026-06-24T19:49:01Z",
                     "git_url": "git://github.com/ecell/ecell4_base.git",
                     "ssh_url": "git@github.com:ecell/ecell4_base.git",
                     "clone_url": "https://github.com/ecell/ecell4_base.git",
@@ -96260,7 +96014,7 @@
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": false,
@@ -96393,28 +96147,28 @@
                     "releases_url": "https://api.github.com/repos/vxl/vxl/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/vxl/vxl/deployments",
                     "created_at": "2013-05-02T18:32:27Z",
-                    "updated_at": "2026-05-19T19:28:03Z",
-                    "pushed_at": "2026-05-11T17:02:33Z",
+                    "updated_at": "2026-11-30T09:43:16Z",
+                    "pushed_at": "2026-09-21T10:10:40Z",
                     "git_url": "git://github.com/vxl/vxl.git",
                     "ssh_url": "git@github.com:vxl/vxl.git",
                     "clone_url": "https://github.com/vxl/vxl.git",
                     "svn_url": "https://github.com/vxl/vxl",
                     "homepage": "https://sf.net/projects/vxl/",
-                    "size": 136103,
-                    "stargazers_count": 256,
-                    "watchers_count": 256,
+                    "size": 136122,
+                    "stargazers_count": 264,
+                    "watchers_count": 264,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": false,
-                    "forks_count": 163,
+                    "forks_count": 166,
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 35,
+                    "open_issues_count": 23,
                     "license": null,
                     "allow_forking": true,
                     "is_template": false,
@@ -96423,9 +96177,9 @@
                     "pull_request_creation_policy": "all",
                     "topics": [],
                     "visibility": "public",
-                    "forks": 163,
-                    "open_issues": 35,
-                    "watchers": 256,
+                    "forks": 166,
+                    "open_issues": 23,
+                    "watchers": 264,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -96436,9 +96190,9 @@
                     },
                     "score": 1
                 },
-                "stars": 256,
+                "stars": 264,
                 "url": "https://api.github.com/repos/vxl/vxl",
-                "watchers": 256
+                "watchers": 264
             }
         ]
     },
@@ -96446,8 +96200,8 @@
         "stimfit": [
             {
                 "actionName": "run-vcpkg",
-                "line": 74,
-                "url": "https://github.com/neurodroid/stimfit/blob/master/.github/workflows/ci.yml#L74",
+                "line": 75,
+                "url": "https://github.com/neurodroid/stimfit/blob/master/.github/workflows/ci.yml#L75",
                 "version": "v11"
             },
             {
@@ -96521,20 +96275,20 @@
                     "releases_url": "https://api.github.com/repos/neurodroid/stimfit/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/neurodroid/stimfit/deployments",
                     "created_at": "2014-01-15T10:34:57Z",
-                    "updated_at": "2026-04-23T08:36:50Z",
-                    "pushed_at": "2026-04-23T08:37:55Z",
+                    "updated_at": "2026-11-07T20:20:40Z",
+                    "pushed_at": "2026-12-17T07:56:19Z",
                     "git_url": "git://github.com/neurodroid/stimfit.git",
                     "ssh_url": "git@github.com:neurodroid/stimfit.git",
                     "clone_url": "https://github.com/neurodroid/stimfit.git",
                     "svn_url": "https://github.com/neurodroid/stimfit",
                     "homepage": null,
-                    "size": 29912,
-                    "stargazers_count": 59,
-                    "watchers_count": 59,
+                    "size": 39876,
+                    "stargazers_count": 62,
+                    "watchers_count": 62,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": true,
                     "has_discussions": false,
@@ -96542,7 +96296,7 @@
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 13,
+                    "open_issues_count": 14,
                     "license": {
                         "key": "gpl-2.0",
                         "name": "GNU General Public License v2.0",
@@ -96558,8 +96312,8 @@
                     "topics": [],
                     "visibility": "public",
                     "forks": 26,
-                    "open_issues": 13,
-                    "watchers": 59,
+                    "open_issues": 14,
+                    "watchers": 62,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -96570,9 +96324,9 @@
                     },
                     "score": 1
                 },
-                "stars": 59,
+                "stars": 62,
                 "url": "https://api.github.com/repos/neurodroid/stimfit",
-                "watchers": 59
+                "watchers": 62
             }
         ]
     },
@@ -96661,20 +96415,20 @@
                     "releases_url": "https://api.github.com/repos/CarVac/filmulator-gui/releases{/id}",
                     "deployments_url": "https://api.github.com/repos/CarVac/filmulator-gui/deployments",
                     "created_at": "2014-01-19T15:58:08Z",
-                    "updated_at": "2026-05-28T15:20:47Z",
-                    "pushed_at": "2026-05-13T00:42:56Z",
+                    "updated_at": "2026-12-18T18:57:17Z",
+                    "pushed_at": "2026-12-05T04:17:15Z",
                     "git_url": "git://github.com/CarVac/filmulator-gui.git",
                     "ssh_url": "git@github.com:CarVac/filmulator-gui.git",
                     "clone_url": "https://github.com/CarVac/filmulator-gui.git",
                     "svn_url": "https://github.com/CarVac/filmulator-gui",
                     "homepage": "https://filmulator.org",
-                    "size": 81580,
-                    "stargazers_count": 748,
-                    "watchers_count": 748,
+                    "size": 81697,
+                    "stargazers_count": 784,
+                    "watchers_count": 784,
                     "language": "C++",
                     "has_issues": true,
                     "has_projects": true,
-                    "has_downloads": true,
+                    "has_downloads": false,
                     "has_wiki": true,
                     "has_pages": false,
                     "has_discussions": false,
@@ -96682,7 +96436,7 @@
                     "mirror_url": null,
                     "archived": false,
                     "disabled": false,
-                    "open_issues_count": 31,
+                    "open_issues_count": 35,
                     "license": {
                         "key": "other",
                         "name": "Other",
@@ -96702,8 +96456,8 @@
                     ],
                     "visibility": "public",
                     "forks": 38,
-                    "open_issues": 31,
-                    "watchers": 748,
+                    "open_issues": 35,
+                    "watchers": 784,
                     "default_branch": "master",
                     "permissions": {
                         "admin": false,
@@ -96714,9 +96468,9 @@
                     },
                     "score": 1
                 },
-                "stars": 748,
+                "stars": 784,
                 "url": "https://api.github.com/repos/CarVac/filmulator-gui",
-                "watchers": 748
+                "watchers": 784
             }
         ]
     },
@@ -111846,6 +111600,399 @@
                 "stars": 50,
                 "url": "https://api.github.com/repos/DGtal-team/DGtalTools",
                 "watchers": 50
+            }
+        ]
+    },
+    "qt-creator": {
+        "qt-creator": [
+            {
+                "actionName": "get-cmake",
+                "line": 39,
+                "url": "https://github.com/qt-creator/qt-creator/blob/master/.github/workflows/plugin_template.yml#L39",
+                "version": "latest"
+            },
+            {
+                "name": "qt-creator",
+                "owner": "qt-creator",
+                "repo_orig": {
+                    "id": 9881671,
+                    "node_id": "MDEwOlJlcG9zaXRvcnk5ODgxNjcx",
+                    "name": "qt-creator",
+                    "full_name": "qt-creator/qt-creator",
+                    "private": false,
+                    "owner": {
+                        "login": "qt-creator",
+                        "id": 30841581,
+                        "node_id": "MDEyOk9yZ2FuaXphdGlvbjMwODQxNTgx",
+                        "avatar_url": "https://avatars.githubusercontent.com/u/30841581?v=4",
+                        "gravatar_id": "",
+                        "url": "https://api.github.com/users/qt-creator",
+                        "html_url": "https://github.com/qt-creator",
+                        "followers_url": "https://api.github.com/users/qt-creator/followers",
+                        "following_url": "https://api.github.com/users/qt-creator/following{/other_user}",
+                        "gists_url": "https://api.github.com/users/qt-creator/gists{/gist_id}",
+                        "starred_url": "https://api.github.com/users/qt-creator/starred{/owner}{/repo}",
+                        "subscriptions_url": "https://api.github.com/users/qt-creator/subscriptions",
+                        "organizations_url": "https://api.github.com/users/qt-creator/orgs",
+                        "repos_url": "https://api.github.com/users/qt-creator/repos",
+                        "events_url": "https://api.github.com/users/qt-creator/events{/privacy}",
+                        "received_events_url": "https://api.github.com/users/qt-creator/received_events",
+                        "type": "Organization",
+                        "user_view_type": "public",
+                        "site_admin": false
+                    },
+                    "html_url": "https://github.com/qt-creator/qt-creator",
+                    "description": "A cross-platform Qt IDE",
+                    "fork": false,
+                    "url": "https://api.github.com/repos/qt-creator/qt-creator",
+                    "forks_url": "https://api.github.com/repos/qt-creator/qt-creator/forks",
+                    "keys_url": "https://api.github.com/repos/qt-creator/qt-creator/keys{/key_id}",
+                    "collaborators_url": "https://api.github.com/repos/qt-creator/qt-creator/collaborators{/collaborator}",
+                    "teams_url": "https://api.github.com/repos/qt-creator/qt-creator/teams",
+                    "hooks_url": "https://api.github.com/repos/qt-creator/qt-creator/hooks",
+                    "issue_events_url": "https://api.github.com/repos/qt-creator/qt-creator/issues/events{/number}",
+                    "events_url": "https://api.github.com/repos/qt-creator/qt-creator/events",
+                    "assignees_url": "https://api.github.com/repos/qt-creator/qt-creator/assignees{/user}",
+                    "branches_url": "https://api.github.com/repos/qt-creator/qt-creator/branches{/branch}",
+                    "tags_url": "https://api.github.com/repos/qt-creator/qt-creator/tags",
+                    "blobs_url": "https://api.github.com/repos/qt-creator/qt-creator/git/blobs{/sha}",
+                    "git_tags_url": "https://api.github.com/repos/qt-creator/qt-creator/git/tags{/sha}",
+                    "git_refs_url": "https://api.github.com/repos/qt-creator/qt-creator/git/refs{/sha}",
+                    "trees_url": "https://api.github.com/repos/qt-creator/qt-creator/git/trees{/sha}",
+                    "statuses_url": "https://api.github.com/repos/qt-creator/qt-creator/statuses/{sha}",
+                    "languages_url": "https://api.github.com/repos/qt-creator/qt-creator/languages",
+                    "stargazers_url": "https://api.github.com/repos/qt-creator/qt-creator/stargazers",
+                    "contributors_url": "https://api.github.com/repos/qt-creator/qt-creator/contributors",
+                    "subscribers_url": "https://api.github.com/repos/qt-creator/qt-creator/subscribers",
+                    "subscription_url": "https://api.github.com/repos/qt-creator/qt-creator/subscription",
+                    "commits_url": "https://api.github.com/repos/qt-creator/qt-creator/commits{/sha}",
+                    "git_commits_url": "https://api.github.com/repos/qt-creator/qt-creator/git/commits{/sha}",
+                    "comments_url": "https://api.github.com/repos/qt-creator/qt-creator/comments{/number}",
+                    "issue_comment_url": "https://api.github.com/repos/qt-creator/qt-creator/issues/comments{/number}",
+                    "contents_url": "https://api.github.com/repos/qt-creator/qt-creator/contents/{+path}",
+                    "compare_url": "https://api.github.com/repos/qt-creator/qt-creator/compare/{base}...{head}",
+                    "merges_url": "https://api.github.com/repos/qt-creator/qt-creator/merges",
+                    "archive_url": "https://api.github.com/repos/qt-creator/qt-creator/{archive_format}{/ref}",
+                    "downloads_url": "https://api.github.com/repos/qt-creator/qt-creator/downloads",
+                    "issues_url": "https://api.github.com/repos/qt-creator/qt-creator/issues{/number}",
+                    "pulls_url": "https://api.github.com/repos/qt-creator/qt-creator/pulls{/number}",
+                    "milestones_url": "https://api.github.com/repos/qt-creator/qt-creator/milestones{/number}",
+                    "notifications_url": "https://api.github.com/repos/qt-creator/qt-creator/notifications{?since,all,participating}",
+                    "labels_url": "https://api.github.com/repos/qt-creator/qt-creator/labels{/name}",
+                    "releases_url": "https://api.github.com/repos/qt-creator/qt-creator/releases{/id}",
+                    "deployments_url": "https://api.github.com/repos/qt-creator/qt-creator/deployments",
+                    "created_at": "2013-05-06T07:34:55Z",
+                    "updated_at": "2026-12-18T07:55:51Z",
+                    "pushed_at": "2026-12-18T15:16:38Z",
+                    "git_url": "git://github.com/qt-creator/qt-creator.git",
+                    "ssh_url": "git@github.com:qt-creator/qt-creator.git",
+                    "clone_url": "https://github.com/qt-creator/qt-creator.git",
+                    "svn_url": "https://github.com/qt-creator/qt-creator",
+                    "homepage": "",
+                    "size": 741193,
+                    "stargazers_count": 3088,
+                    "watchers_count": 3088,
+                    "language": "C++",
+                    "has_issues": false,
+                    "has_projects": false,
+                    "has_downloads": false,
+                    "has_wiki": false,
+                    "has_pages": false,
+                    "has_discussions": false,
+                    "forks_count": 873,
+                    "mirror_url": null,
+                    "archived": false,
+                    "disabled": false,
+                    "open_issues_count": 5,
+                    "license": null,
+                    "allow_forking": true,
+                    "is_template": false,
+                    "web_commit_signoff_required": false,
+                    "has_pull_requests": false,
+                    "pull_request_creation_policy": "all",
+                    "topics": [],
+                    "visibility": "public",
+                    "forks": 873,
+                    "open_issues": 5,
+                    "watchers": 3088,
+                    "default_branch": "master",
+                    "permissions": {
+                        "admin": false,
+                        "maintain": false,
+                        "push": false,
+                        "triage": false,
+                        "pull": true
+                    },
+                    "score": 1
+                },
+                "stars": 3088,
+                "url": "https://api.github.com/repos/qt-creator/qt-creator",
+                "watchers": 3088
+            }
+        ]
+    },
+    "horde3d": {
+        "Horde3D": [
+            {
+                "actionName": "get-cmake",
+                "line": 82,
+                "url": "https://github.com/horde3d/Horde3D/blob/master/.github/workflows/macos.yml#L82",
+                "version": "latest"
+            },
+            {
+                "name": "Horde3D",
+                "owner": "horde3d",
+                "repo_orig": {
+                    "id": 12648744,
+                    "node_id": "MDEwOlJlcG9zaXRvcnkxMjY0ODc0NA==",
+                    "name": "Horde3D",
+                    "full_name": "horde3d/Horde3D",
+                    "private": false,
+                    "owner": {
+                        "login": "horde3d",
+                        "id": 5401047,
+                        "node_id": "MDQ6VXNlcjU0MDEwNDc=",
+                        "avatar_url": "https://avatars.githubusercontent.com/u/5401047?v=4",
+                        "gravatar_id": "",
+                        "url": "https://api.github.com/users/horde3d",
+                        "html_url": "https://github.com/horde3d",
+                        "followers_url": "https://api.github.com/users/horde3d/followers",
+                        "following_url": "https://api.github.com/users/horde3d/following{/other_user}",
+                        "gists_url": "https://api.github.com/users/horde3d/gists{/gist_id}",
+                        "starred_url": "https://api.github.com/users/horde3d/starred{/owner}{/repo}",
+                        "subscriptions_url": "https://api.github.com/users/horde3d/subscriptions",
+                        "organizations_url": "https://api.github.com/users/horde3d/orgs",
+                        "repos_url": "https://api.github.com/users/horde3d/repos",
+                        "events_url": "https://api.github.com/users/horde3d/events{/privacy}",
+                        "received_events_url": "https://api.github.com/users/horde3d/received_events",
+                        "type": "User",
+                        "user_view_type": "public",
+                        "site_admin": false
+                    },
+                    "html_url": "https://github.com/horde3d/Horde3D",
+                    "description": "Horde3D is a small 3D rendering and animation engine. It is written in an effort to create an engine being as lightweight and conceptually clean as possible.",
+                    "fork": false,
+                    "url": "https://api.github.com/repos/horde3d/Horde3D",
+                    "forks_url": "https://api.github.com/repos/horde3d/Horde3D/forks",
+                    "keys_url": "https://api.github.com/repos/horde3d/Horde3D/keys{/key_id}",
+                    "collaborators_url": "https://api.github.com/repos/horde3d/Horde3D/collaborators{/collaborator}",
+                    "teams_url": "https://api.github.com/repos/horde3d/Horde3D/teams",
+                    "hooks_url": "https://api.github.com/repos/horde3d/Horde3D/hooks",
+                    "issue_events_url": "https://api.github.com/repos/horde3d/Horde3D/issues/events{/number}",
+                    "events_url": "https://api.github.com/repos/horde3d/Horde3D/events",
+                    "assignees_url": "https://api.github.com/repos/horde3d/Horde3D/assignees{/user}",
+                    "branches_url": "https://api.github.com/repos/horde3d/Horde3D/branches{/branch}",
+                    "tags_url": "https://api.github.com/repos/horde3d/Horde3D/tags",
+                    "blobs_url": "https://api.github.com/repos/horde3d/Horde3D/git/blobs{/sha}",
+                    "git_tags_url": "https://api.github.com/repos/horde3d/Horde3D/git/tags{/sha}",
+                    "git_refs_url": "https://api.github.com/repos/horde3d/Horde3D/git/refs{/sha}",
+                    "trees_url": "https://api.github.com/repos/horde3d/Horde3D/git/trees{/sha}",
+                    "statuses_url": "https://api.github.com/repos/horde3d/Horde3D/statuses/{sha}",
+                    "languages_url": "https://api.github.com/repos/horde3d/Horde3D/languages",
+                    "stargazers_url": "https://api.github.com/repos/horde3d/Horde3D/stargazers",
+                    "contributors_url": "https://api.github.com/repos/horde3d/Horde3D/contributors",
+                    "subscribers_url": "https://api.github.com/repos/horde3d/Horde3D/subscribers",
+                    "subscription_url": "https://api.github.com/repos/horde3d/Horde3D/subscription",
+                    "commits_url": "https://api.github.com/repos/horde3d/Horde3D/commits{/sha}",
+                    "git_commits_url": "https://api.github.com/repos/horde3d/Horde3D/git/commits{/sha}",
+                    "comments_url": "https://api.github.com/repos/horde3d/Horde3D/comments{/number}",
+                    "issue_comment_url": "https://api.github.com/repos/horde3d/Horde3D/issues/comments{/number}",
+                    "contents_url": "https://api.github.com/repos/horde3d/Horde3D/contents/{+path}",
+                    "compare_url": "https://api.github.com/repos/horde3d/Horde3D/compare/{base}...{head}",
+                    "merges_url": "https://api.github.com/repos/horde3d/Horde3D/merges",
+                    "archive_url": "https://api.github.com/repos/horde3d/Horde3D/{archive_format}{/ref}",
+                    "downloads_url": "https://api.github.com/repos/horde3d/Horde3D/downloads",
+                    "issues_url": "https://api.github.com/repos/horde3d/Horde3D/issues{/number}",
+                    "pulls_url": "https://api.github.com/repos/horde3d/Horde3D/pulls{/number}",
+                    "milestones_url": "https://api.github.com/repos/horde3d/Horde3D/milestones{/number}",
+                    "notifications_url": "https://api.github.com/repos/horde3d/Horde3D/notifications{?since,all,participating}",
+                    "labels_url": "https://api.github.com/repos/horde3d/Horde3D/labels{/name}",
+                    "releases_url": "https://api.github.com/repos/horde3d/Horde3D/releases{/id}",
+                    "deployments_url": "https://api.github.com/repos/horde3d/Horde3D/deployments",
+                    "created_at": "2013-09-06T16:22:49Z",
+                    "updated_at": "2026-12-15T20:26:36Z",
+                    "pushed_at": "2026-09-09T19:03:58Z",
+                    "git_url": "git://github.com/horde3d/Horde3D.git",
+                    "ssh_url": "git@github.com:horde3d/Horde3D.git",
+                    "clone_url": "https://github.com/horde3d/Horde3D.git",
+                    "svn_url": "https://github.com/horde3d/Horde3D",
+                    "homepage": "http://horde3d.org/",
+                    "size": 12526,
+                    "stargazers_count": 1597,
+                    "watchers_count": 1597,
+                    "language": "C++",
+                    "has_issues": true,
+                    "has_projects": true,
+                    "has_downloads": false,
+                    "has_wiki": false,
+                    "has_pages": false,
+                    "has_discussions": false,
+                    "forks_count": 306,
+                    "mirror_url": null,
+                    "archived": false,
+                    "disabled": false,
+                    "open_issues_count": 21,
+                    "license": null,
+                    "allow_forking": true,
+                    "is_template": false,
+                    "web_commit_signoff_required": false,
+                    "has_pull_requests": true,
+                    "pull_request_creation_policy": "all",
+                    "topics": [
+                        "3d-graphics",
+                        "rendering-engine"
+                    ],
+                    "visibility": "public",
+                    "forks": 306,
+                    "open_issues": 21,
+                    "watchers": 1597,
+                    "default_branch": "master",
+                    "permissions": {
+                        "admin": false,
+                        "maintain": false,
+                        "push": false,
+                        "triage": false,
+                        "pull": true
+                    },
+                    "score": 1
+                },
+                "stars": 1597,
+                "url": "https://api.github.com/repos/horde3d/Horde3D",
+                "watchers": 1597
+            }
+        ]
+    },
+    "fmihpc": {
+        "vlasiator": [
+            {
+                "actionName": "get-cmake",
+                "line": 263,
+                "url": "https://github.com/fmihpc/vlasiator/blob/master/.github/workflows/github-ci.yml#L263",
+                "version": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4"
+            },
+            {
+                "name": "vlasiator",
+                "owner": "fmihpc",
+                "repo_orig": {
+                    "id": 16344571,
+                    "node_id": "MDEwOlJlcG9zaXRvcnkxNjM0NDU3MQ==",
+                    "name": "vlasiator",
+                    "full_name": "fmihpc/vlasiator",
+                    "private": false,
+                    "owner": {
+                        "login": "fmihpc",
+                        "id": 6056775,
+                        "node_id": "MDEyOk9yZ2FuaXphdGlvbjYwNTY3NzU=",
+                        "avatar_url": "https://avatars.githubusercontent.com/u/6056775?v=4",
+                        "gravatar_id": "",
+                        "url": "https://api.github.com/users/fmihpc",
+                        "html_url": "https://github.com/fmihpc",
+                        "followers_url": "https://api.github.com/users/fmihpc/followers",
+                        "following_url": "https://api.github.com/users/fmihpc/following{/other_user}",
+                        "gists_url": "https://api.github.com/users/fmihpc/gists{/gist_id}",
+                        "starred_url": "https://api.github.com/users/fmihpc/starred{/owner}{/repo}",
+                        "subscriptions_url": "https://api.github.com/users/fmihpc/subscriptions",
+                        "organizations_url": "https://api.github.com/users/fmihpc/orgs",
+                        "repos_url": "https://api.github.com/users/fmihpc/repos",
+                        "events_url": "https://api.github.com/users/fmihpc/events{/privacy}",
+                        "received_events_url": "https://api.github.com/users/fmihpc/received_events",
+                        "type": "Organization",
+                        "user_view_type": "public",
+                        "site_admin": false
+                    },
+                    "html_url": "https://github.com/fmihpc/vlasiator",
+                    "description": "Vlasiator - ten letters you can count on",
+                    "fork": false,
+                    "url": "https://api.github.com/repos/fmihpc/vlasiator",
+                    "forks_url": "https://api.github.com/repos/fmihpc/vlasiator/forks",
+                    "keys_url": "https://api.github.com/repos/fmihpc/vlasiator/keys{/key_id}",
+                    "collaborators_url": "https://api.github.com/repos/fmihpc/vlasiator/collaborators{/collaborator}",
+                    "teams_url": "https://api.github.com/repos/fmihpc/vlasiator/teams",
+                    "hooks_url": "https://api.github.com/repos/fmihpc/vlasiator/hooks",
+                    "issue_events_url": "https://api.github.com/repos/fmihpc/vlasiator/issues/events{/number}",
+                    "events_url": "https://api.github.com/repos/fmihpc/vlasiator/events",
+                    "assignees_url": "https://api.github.com/repos/fmihpc/vlasiator/assignees{/user}",
+                    "branches_url": "https://api.github.com/repos/fmihpc/vlasiator/branches{/branch}",
+                    "tags_url": "https://api.github.com/repos/fmihpc/vlasiator/tags",
+                    "blobs_url": "https://api.github.com/repos/fmihpc/vlasiator/git/blobs{/sha}",
+                    "git_tags_url": "https://api.github.com/repos/fmihpc/vlasiator/git/tags{/sha}",
+                    "git_refs_url": "https://api.github.com/repos/fmihpc/vlasiator/git/refs{/sha}",
+                    "trees_url": "https://api.github.com/repos/fmihpc/vlasiator/git/trees{/sha}",
+                    "statuses_url": "https://api.github.com/repos/fmihpc/vlasiator/statuses/{sha}",
+                    "languages_url": "https://api.github.com/repos/fmihpc/vlasiator/languages",
+                    "stargazers_url": "https://api.github.com/repos/fmihpc/vlasiator/stargazers",
+                    "contributors_url": "https://api.github.com/repos/fmihpc/vlasiator/contributors",
+                    "subscribers_url": "https://api.github.com/repos/fmihpc/vlasiator/subscribers",
+                    "subscription_url": "https://api.github.com/repos/fmihpc/vlasiator/subscription",
+                    "commits_url": "https://api.github.com/repos/fmihpc/vlasiator/commits{/sha}",
+                    "git_commits_url": "https://api.github.com/repos/fmihpc/vlasiator/git/commits{/sha}",
+                    "comments_url": "https://api.github.com/repos/fmihpc/vlasiator/comments{/number}",
+                    "issue_comment_url": "https://api.github.com/repos/fmihpc/vlasiator/issues/comments{/number}",
+                    "contents_url": "https://api.github.com/repos/fmihpc/vlasiator/contents/{+path}",
+                    "compare_url": "https://api.github.com/repos/fmihpc/vlasiator/compare/{base}...{head}",
+                    "merges_url": "https://api.github.com/repos/fmihpc/vlasiator/merges",
+                    "archive_url": "https://api.github.com/repos/fmihpc/vlasiator/{archive_format}{/ref}",
+                    "downloads_url": "https://api.github.com/repos/fmihpc/vlasiator/downloads",
+                    "issues_url": "https://api.github.com/repos/fmihpc/vlasiator/issues{/number}",
+                    "pulls_url": "https://api.github.com/repos/fmihpc/vlasiator/pulls{/number}",
+                    "milestones_url": "https://api.github.com/repos/fmihpc/vlasiator/milestones{/number}",
+                    "notifications_url": "https://api.github.com/repos/fmihpc/vlasiator/notifications{?since,all,participating}",
+                    "labels_url": "https://api.github.com/repos/fmihpc/vlasiator/labels{/name}",
+                    "releases_url": "https://api.github.com/repos/fmihpc/vlasiator/releases{/id}",
+                    "deployments_url": "https://api.github.com/repos/fmihpc/vlasiator/deployments",
+                    "created_at": "2014-01-29T12:49:16Z",
+                    "updated_at": "2026-12-07T16:26:24Z",
+                    "pushed_at": "2026-12-08T14:20:17Z",
+                    "git_url": "git://github.com/fmihpc/vlasiator.git",
+                    "ssh_url": "git@github.com:fmihpc/vlasiator.git",
+                    "clone_url": "https://github.com/fmihpc/vlasiator.git",
+                    "svn_url": "https://github.com/fmihpc/vlasiator",
+                    "homepage": "https://www.helsinki.fi/en/researchgroups/vlasiator",
+                    "size": 341501,
+                    "stargazers_count": 69,
+                    "watchers_count": 69,
+                    "language": "C++",
+                    "has_issues": true,
+                    "has_projects": true,
+                    "has_downloads": false,
+                    "has_wiki": true,
+                    "has_pages": true,
+                    "has_discussions": false,
+                    "forks_count": 58,
+                    "mirror_url": null,
+                    "archived": false,
+                    "disabled": false,
+                    "open_issues_count": 217,
+                    "license": {
+                        "key": "other",
+                        "name": "Other",
+                        "spdx_id": "NOASSERTION",
+                        "url": null,
+                        "node_id": "MDc6TGljZW5zZTA="
+                    },
+                    "allow_forking": true,
+                    "is_template": false,
+                    "web_commit_signoff_required": false,
+                    "has_pull_requests": true,
+                    "pull_request_creation_policy": "all",
+                    "topics": [],
+                    "visibility": "public",
+                    "forks": 58,
+                    "open_issues": 217,
+                    "watchers": 69,
+                    "default_branch": "master",
+                    "permissions": {
+                        "admin": false,
+                        "maintain": false,
+                        "push": false,
+                        "triage": false,
+                        "pull": true
+                    },
+                    "score": 1
+                },
+                "stars": 69,
+                "url": "https://api.github.com/repos/fmihpc/vlasiator",
+                "watchers": 69
             }
         ]
     }
